@@ -7,7 +7,7 @@ const posts = (await getPosts()).slice(0, 3);
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
 ---
 <Base title={me.name}>
-  <div class="mark" aria-label={me.name}><b>pranav</b><span aria-hidden="true">Mo bi le</span></div>
+  <div class="mark"><b>pranav</b><span aria-hidden="true">Mo bi le</span></div>
   <div class="eyebrow">{me.location}</div>
   <h1>I solve product problems with mobile apps and AI systems.</h1>
   <p class="lead">{me.bio}</p>

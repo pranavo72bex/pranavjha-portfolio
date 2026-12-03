@@ -32,11 +32,12 @@ const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/w
   <script is:inline define:vars={{ ga }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',ga);</script></>}
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="bar"><div class="wrap">
     <a class="brand" href="/">{me.name}</a>
-    <nav>{nav.map(([h, l]) => <a href={h} aria-current={(h === '/' ? path === '/' : path.startsWith(h)) ? 'page' : undefined}>{l}</a>)}</nav>
+    <nav aria-label="Main">{nav.map(([h, l]) => <a href={h} aria-current={(h === '/' ? path === '/' : path.startsWith(h)) ? 'page' : undefined}>{l}</a>)}</nav>
   </div></header>
-  <main class="wrap"><slot /></main>
+  <main id="main" class="wrap"><slot /></main>
   <footer class="wrap foot">© {new Date().getFullYear()} {me.name} · {me.location}</footer>
 </body>
 </html>

@@ -8,8 +8,8 @@ a:hover{color:var(--acc-ink)}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
 .bar .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;font:13px var(--mono)}
 .brand{font:500 15px var(--sans);text-decoration:none}
-nav a{margin-inline-start:24px;text-decoration:none;color:var(--mute)}
-nav a[aria-current]{color:var(--fg);background:var(--fg);color:var(--bg);padding:2px 8px}
+nav{margin-inline-end:-8px}nav a{margin-inline-start:16px;padding:2px 8px;text-decoration:none;color:var(--mute)}
+nav a[aria-current]{color:var(--fg);background:var(--fg);color:var(--bg)}
 main.wrap{padding-top:clamp(16px,4vw,40px);padding-bottom:80px}
 h1{font:500 clamp(2rem,5vw,3.2rem)/1.1 var(--sans);letter-spacing:-.02em;margin:0 0 20px}
 h2{font:500 13px var(--mono);color:var(--mute);margin:56px 0 0;padding-bottom:12px;border-bottom:1px solid var(--line)}
@@ -38,8 +38,8 @@ a.card:hover h3{color:var(--acc-ink)}
 .job{padding:20px 0;border-bottom:1px solid var(--line)}
 .job ul{padding-inline-start:20px;margin:12px 0 0;max-width:46em}
 dl{display:grid;grid-template-columns:160px minmax(0,1fr);gap:12px 24px;margin:20px 0 0}dt{font:13px var(--mono);color:var(--mute)}dd{margin:0}
-@media(max-width:480px){nav a:first-child{margin-inline-start:0}.bar .wrap{height:auto;min-height:64px;flex-wrap:wrap;padding-block:8px}}
-@media(max-width:560px){.card > .meta{grid-column:1;grid-row:auto;text-align:start}dl{grid-template-columns:1fr;gap:2px}dt{margin-top:12px}nav a{margin-inline-start:12px}}
+@media(max-width:480px){nav{margin-inline-start:-8px}nav a:first-child{margin-inline-start:0}.bar .wrap{height:auto;min-height:64px;flex-wrap:wrap;padding-block:8px}}
+@media(max-width:560px){.card > .meta{grid-column:1;grid-row:auto;text-align:start}dl{grid-template-columns:1fr;gap:2px}dt{margin-top:12px}nav a{margin-inline-start:0}}
 .prose{max-width:42em}.prose h2{font:500 1.3rem var(--sans);color:var(--fg);border:0;margin-top:36px}
 .prose pre{background:var(--fg);color:var(--bg);padding:16px;overflow:auto}.prose code{font-family:var(--mono);font-size:.9em}
 .prose blockquote{margin:16px 0;padding-inline-start:16px;border-inline-start:3px solid var(--acc)}.prose img{max-width:100%}

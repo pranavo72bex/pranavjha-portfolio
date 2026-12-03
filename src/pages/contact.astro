@@ -19,7 +19,7 @@ const gmail = `https://mail.google.com/mail/?view=cm&to=${me.email}&su=${encodeU
     };
   </script>
   <div class="cards">
-    <a class="card" href={gmail} target="_blank" rel="noopener"><h3>Email</h3><p>{me.email}</p></a>
-    {me.links.map(l => <a class="card" href={l.href}><h3>{l.label}</h3><p>{l.href.replace('https://', '')}</p></a>)}
+    <div class="card"><h3><a href={gmail} target="_blank" rel="noopener">Email</a></h3><p>{me.email}</p></div>
+    {me.links.map(l => <div class="card"><h3><a href={l.href}>{l.label}</a></h3><p>{l.href.replace('https://', '')}</p></div>)}
   </div>
 </Base>

@@ -31,7 +31,7 @@ h3{margin:0;font-size:1.1rem;font-weight:500}
 .card > *{grid-column:1/-1}
 .card > h3{grid-column:1}
 .card > .meta{grid-column:2;grid-row:1;text-align:end}
-a.card:hover h3{color:var(--acc-ink)}
+.card{position:relative}.card h3 a{text-decoration:none}.card h3 a::after{content:"";position:absolute;inset:0}.card h3 a:focus-visible::after{outline:2px solid var(--fg);outline-offset:2px}.card:hover h3 a{color:var(--acc-ink)}
 .card p{margin:8px 0 0;color:var(--mute);max-width:44em}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .tags span{font:12px var(--mono);border:1px solid var(--line);border-radius:4px;padding:2px 8px}

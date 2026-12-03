@@ -8,11 +8,11 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
 <Base title="Projects" description="Projects by Pranav Jha: Flutter and Android apps, an AI data-analysis agent and open-source contributions to Flutter and Ubuntu.">
   <h1>Projects</h1>
   <p class="lead">Products I have designed, built and released</p>
-  <div class="cards">{projects.map(p => <a class="card" href={`/projects/${p.id}`}>
-    <h3>{p.data.title}</h3><div class="meta">{p.data.period}</div><p>{p.data.summary}</p>
-    <div class="tags">{p.data.stack.map(s => <span>{s}</span>)}</div></a>)}</div>
+  <div class="cards">{projects.map(p => <div class="card">
+    <h3><a href={`/projects/${p.id}`}>{p.data.title}</a></h3><div class="meta">{p.data.period}</div><p>{p.data.summary}</p>
+    <div class="tags">{p.data.stack.map(s => <span>{s}</span>)}</div></div>)}</div>
   {repos.length > 0 && <><h2>Open source on GitHub</h2>
-  <div class="cards">{repos.map(r => <a class="card" href={r.url} target="_blank" rel="noopener"><h3>{r.name} ↗</h3><p>{r.desc}</p>
-    <div class="tags">{r.lang && <span>{r.lang}</span>}{r.stars > 0 && <span>★ {r.stars}</span>}</div></a>)}</div>
+  <div class="cards">{repos.map(r => <div class="card"><h3><a href={r.url} target="_blank" rel="noopener">{r.name} ↗</a></h3><p>{r.desc}</p>
+    <div class="tags">{r.lang && <span>{r.lang}</span>}{r.stars > 0 && <span>★ {r.stars}</span>}</div></div>)}</div>
   <p><a href="https://github.com/pranavo72bex">All repositories on GitHub</a></p></>}
 </Base>

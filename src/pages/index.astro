@@ -16,9 +16,9 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
   <h2>Problems I solve</h2>
   <div class="cards">{services.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
   <h2>Selected work</h2>
-  <div class="cards">{projects.map(p => <a class="card" href={`/projects/${p.id}`}><h3>{p.data.title}</h3><p>{p.data.summary}</p></a>)}</div>
+  <div class="cards">{projects.map(p => <div class="card"><h3><a href={`/projects/${p.id}`}>{p.data.title}</a></h3><p>{p.data.summary}</p></div>)}</div>
   {posts.length > 0 && <><h2>Writing</h2>
-  <div class="cards">{posts.map(p => <a class="card" href={p.link} target="_blank" rel="noopener"><h3>{p.title} ↗</h3><div class="meta">{p.date.toLocaleDateString('en', { dateStyle: 'long' })}</div></a>)}</div>
+  <div class="cards">{posts.map(p => <div class="card"><h3><a href={p.link} target="_blank" rel="noopener">{p.title} ↗</a></h3><div class="meta">{p.date.toLocaleDateString('en', { dateStyle: 'long' })}</div></div>)}</div>
   <p><a href="/writing">All articles</a></p></>}
   <div class="btns"><a class="btn p" href="/contact">Start a conversation</a><a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a></div>
 </Base>

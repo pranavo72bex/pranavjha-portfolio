@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="Built with Astro" src="https://img.shields.io/badge/Astro-static%20site-BC52EE?style=for-the-badge&amp;logo=astro&amp;logoColor=white">
-  <img alt="Status: private until launch" src="https://img.shields.io/badge/status-private%20until%20launch-orange?style=for-the-badge">
+  <img alt="Status: live" src="https://img.shields.io/badge/status-live-2ea89c?style=for-the-badge">
   <img alt="Deploys to GitHub Pages" src="https://img.shields.io/badge/deploy-GitHub%20Pages-2ea89c?style=for-the-badge">
 </p>
 
@@ -93,7 +93,7 @@ flowchart LR
     S --> P["GitHub Pages<br/>pranavjha.com.np"]
 ```
 
-- **Articles and repos update on the next build.** A weekly scheduled build keeps them current once the site is live.
+- **Articles and repos update on the next build.** A daily scheduled build keeps them current, so a newly open-sourced repo appears within a day.
 - **A failed fetch never breaks the build.** If Medium or GitHub is unreachable, that section is left out.
 
 ## Run it
@@ -116,15 +116,11 @@ PUBLIC_GA_ID=G-XXXXXXXXXX
 
 ## Deploy
 
-The site deploys to GitHub Pages through `.github/workflows/deploy.yml`. Pages needs a public repository on the free plan, so the workflow only runs by hand until launch.
+The site deploys to GitHub Pages through `.github/workflows/deploy.yml`. It rebuilds on every push to `main` and once a day. Setup:
 
-At launch:
-
-1. Make the repository public.
-2. In the workflow, enable the `push` and weekly `schedule` triggers.
-3. Set Settings → Pages → Source to **GitHub Actions**.
-4. Add the repository variable `PUBLIC_GA_ID`.
-5. Point the domain at GitHub Pages: a `www` CNAME to `pranavo72bex.github.io` and four A records for the root (`185.199.108.153`, `.109.153`, `.110.153`, `.111.153`). `public/CNAME` already holds `pranavjha.com.np`.
+1. Set Settings → Pages → Source to **GitHub Actions**.
+2. Add the repository variable `PUBLIC_GA_ID`.
+3. Point the domain at GitHub Pages: a `www` CNAME to `pranavo72bex.github.io` and four A records for the root (`185.199.108.153`, `.109.153`, `.110.153`, `.111.153`). `public/CNAME` already holds `pranavjha.com.np`.
 
 ## FAQ
 
@@ -135,7 +131,7 @@ Only if you set `PUBLIC_GA_ID`. With an empty value, no analytics script is adde
 Some posts are published through `articles.wesionary.team`. The site only links to them and never copies their text.
 
 **Why does a new article not show up?**
-The lists refresh on a build. Push a commit, run the workflow, or wait for the weekly build.
+The lists refresh on a build. Push a commit, run the workflow, or wait for the daily build.
 
 **Why is a GitHub repo missing from Projects?**
 Forks, repos without a description and your profile README repo are left out on purpose.

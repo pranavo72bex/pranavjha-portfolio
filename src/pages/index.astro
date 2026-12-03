@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { getPosts } from '../data/medium';
-import { me, stats, services, highlights } from '../data/cv';
+import { me, stats, services, highlights, jobs } from '../data/cv';
 const posts = (await getPosts()).slice(0, 3);
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
 ---
@@ -16,6 +16,9 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
   <h2>Highlights</h2>
   <p>I solve product problems with mobile apps and AI systems. Here is the track record so far.</p>
   <ul>{highlights.map(h => <li>{h}</li>)}</ul>
+  <h2>Recent experience</h2>
+  {jobs.slice(0, 2).map(j => <div class="job"><h3>{j.title} · {j.org}</h3><div class="meta">{j.when}</div><ul>{j.points.map(p => <li>{p}</li>)}</ul></div>)}
+  <p><a href="/about">Full experience</a></p>
   <h2>Problems I solve</h2>
   <div class="cards">{services.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
   <h2>Selected work</h2>

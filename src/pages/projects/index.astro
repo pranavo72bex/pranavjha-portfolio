@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 const repos = await getRepos();
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 ---
-<Base title="Projects">
+<Base title="Projects" description="Projects by Pranav Jha: Flutter and Android apps, an AI data-analysis agent and open-source contributions to Flutter and Ubuntu.">
   <h1>Projects</h1>
   <p class="lead">Products I have designed, built and released</p>
   <div class="cards">{projects.map(p => <a class="card" href={`/projects/${p.id}`}>

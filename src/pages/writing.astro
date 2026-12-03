@@ -4,7 +4,7 @@ import { getPosts } from '../data/medium';
 import { me } from '../data/cv';
 const posts = await getPosts();
 ---
-<Base title="Writing">
+<Base title="Writing" description="Articles by Pranav Jha on Flutter, Linux and LLM engineering.">
   <h1>Writing</h1>
   <p class="lead">Articles on Flutter, Linux and LLM engineering. Each one opens on Medium.</p>
   <div class="cards">{posts.map(p => <a class="card" href={p.link} target="_blank" rel="noopener">

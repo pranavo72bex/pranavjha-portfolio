@@ -4,13 +4,23 @@ import '../styles/global.css';
 const { title, description = 'Mobile engineer who solves product problems with Flutter apps and AI systems. 7+ years, 6+ production apps, based in Kathmandu.' } = Astro.props;
 const path = Astro.url.pathname;
 const ga = import.meta.env.PUBLIC_GA_ID;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'Person', '@id': new URL('/#person', Astro.site).href, name: me.name, alternateName: ['pranavjha', 'Pranav Jha Nepal'],
+    url: Astro.site.href, image: new URL('/social-preview.png', Astro.site).href, jobTitle: 'Mobile Engineer',
+    worksFor: { '@type': 'Organization', name: 'wesionaryTEAM' }, address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
+    knowsAbout: ['Flutter', 'Dart', 'Android', 'iOS', 'LLM engineering', 'AI agents'], sameAs: me.links.map(l => l.href.startsWith('http') ? l.href : `https://${l.href}`) },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Pranav Jha', alternateName: 'pranavjha', url: Astro.site.href, inLanguage: 'en', author: { '@id': new URL('/#person', Astro.site).href } },
+];
 const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/writing', 'Writing'], ['/contact', 'Contact']];
 ---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title === me.name ? title : `${title} · ${me.name}`}</title>
+  <title>{title === me.name ? `${me.name} (pranavjha) · Mobile Engineer, Flutter & AI` : `${title} · ${me.name}`}</title>
+  <meta name="author" content={me.name} /><meta name="robots" content="index, follow, max-image-preview:large" /><meta property="og:site_name" content="Pranav Jha" /><meta property="og:locale" content="en_US" />
+  <meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} />
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <meta name="description" content={description} />
   <link rel="canonical" href={new URL(path, Astro.site)} />
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:url" content={new URL(path, Astro.site)} />

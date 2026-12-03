@@ -8,7 +8,7 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
 <Base title="Projects">
   <h1>Projects</h1>
   <p class="lead">Products I have designed, built and released.</p>
-  <div class="cards" style="margin-top:28px">{projects.map(p => <a class="card" href={`/projects/${p.id}`}>
+  <div class="cards">{projects.map(p => <a class="card" href={`/projects/${p.id}`}>
     <h3>{p.data.title}</h3><div class="meta">{p.data.period}</div><p>{p.data.summary}</p>
     <div class="tags">{p.data.stack.map(s => <span>{s}</span>)}</div></a>)}</div>
   {repos.length > 0 && <><h2>Open source on GitHub</h2>

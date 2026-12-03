@@ -9,7 +9,7 @@ const gmail = `https://mail.google.com/mail/?view=cm&to=${me.email}&su=${encodeU
   <p class="email">{me.email}</p>
   <div class="btns">
     <a class="btn p" href={gmail} target="_blank" rel="noopener">Write in Gmail</a>
-    <button class="btn" id="copy" type="button">Copy email</button>
+    <button class="btn" id="copy" type="button" aria-live="polite">Copy email</button>
     <a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a>
   </div>
   <script is:inline define:vars={{ email: me.email }}>
@@ -18,7 +18,7 @@ const gmail = `https://mail.google.com/mail/?view=cm&to=${me.email}&su=${encodeU
       catch { prompt('Copy my email', email); }
     };
   </script>
-  <div class="cards" style="margin-top:28px">
+  <div class="cards">
     <a class="card" href={gmail} target="_blank" rel="noopener"><h3>Email</h3><p>{me.email}</p></a>
     {me.links.map(l => <a class="card" href={l.href}><h3>{l.label}</h3><p>{l.href.replace('https://', '')}</p></a>)}
   </div>

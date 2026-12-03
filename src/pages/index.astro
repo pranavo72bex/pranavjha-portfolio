@@ -20,5 +20,5 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
   {posts.length > 0 && <><h2>Writing</h2>
   <div class="cards">{posts.map(p => <a class="card" href={p.link} target="_blank" rel="noopener"><h3>{p.title} ↗</h3><div class="meta">{p.date.toLocaleDateString('en', { dateStyle: 'long' })}</div></a>)}</div>
   <p><a href="/writing">All articles</a></p></>}
-  <p style="margin-top:40px"><a class="btn p" href="/contact">Start a conversation</a> <a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a></p>
+  <div class="btns"><a class="btn p" href="/contact">Start a conversation</a><a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a></div>
 </Base>

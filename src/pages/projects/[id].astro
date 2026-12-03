@@ -9,8 +9,8 @@ const { Content } = await render(p);
 ---
 <Base title={p.data.title} description={p.data.summary}>
   <a class="meta" href="/projects">← Projects</a>
-  <h1 style="margin-top:12px">{p.data.title}</h1>
+  <h1>{p.data.title}</h1>
   <div class="meta">{p.data.period}</div>
-  <div class="tags" style="margin-bottom:24px">{p.data.stack.map(s => <span>{s}</span>)}</div>
+  <div class="tags">{p.data.stack.map(s => <span>{s}</span>)}</div>
   <article class="prose"><Content /></article>
 </Base>

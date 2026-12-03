@@ -20,7 +20,7 @@ const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/w
   <title>{title === me.name ? `${me.name} (pranavjha) · Mobile Engineer, Flutter & AI` : `${title} · ${me.name}`}</title>
   <meta name="author" content={me.name} /><meta name="robots" content="index, follow, max-image-preview:large" /><meta property="og:site_name" content="Pranav Jha" /><meta property="og:locale" content="en_US" />
   <meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} />
-  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, "\\u003c")} />
   <meta name="description" content={description} />
   <link rel="canonical" href={new URL(path, Astro.site)} />
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:url" content={new URL(path, Astro.site)} />

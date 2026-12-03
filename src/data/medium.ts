@@ -4,7 +4,7 @@ export async function getPosts(): Promise<Post[]> {
   try {
     const xml = await (await fetch('https://medium.com/feed/@pranav072bex', { headers: { 'user-agent': 'Mozilla/5.0' } })).text();
     const un = (s: string) => s.replace(/<!\[CDATA\[|\]\]>/g, '').trim();
-    return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, i]) => ({
+    return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].filter(([, i]) => /<link>(<!\[CDATA\[)?https:\/\/medium\.com\//.test(i)).map(([, i]) => ({
       title: un(i.match(/<title>([\s\S]*?)<\/title>/)![1]),
       link: un(i.match(/<link>([\s\S]*?)<\/link>/)![1]),
       date: new Date(i.match(/<pubDate>([\s\S]*?)<\/pubDate>/)![1]),

@@ -1,7 +1,7 @@
 ---
 import { me } from '../data/cv';
 import '../styles/global.css';
-const { title, description = me.bio } = Astro.props;
+const { title, description = 'Mobile engineer who solves product problems with Flutter apps and AI systems. 7+ years, 6+ production apps, based in Kathmandu.' } = Astro.props;
 const path = Astro.url.pathname;
 const ga = import.meta.env.PUBLIC_GA_ID;
 const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/writing', 'Writing'], ['/contact', 'Contact']];
@@ -14,7 +14,8 @@ const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/w
   <meta name="description" content={description} />
   <link rel="canonical" href={new URL(path, Astro.site)} />
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:url" content={new URL(path, Astro.site)} />
-  <meta property="og:image" content={new URL("/social-preview.png", Astro.site)} /><meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image" content={new URL("/social-preview.png", Astro.site)} /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="640" /><meta property="og:image:alt" content="Pranav Jha, mobile engineer" />
+  <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content={new URL("/social-preview.png", Astro.site)} />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Lexend:wght@400;500;600;700&display=swap" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%231d4ed8%22/><text x=%2216%22 y=%2224%22 font-size=%2220%22 font-family=%22sans-serif%22 font-weight=%22700%22 text-anchor=%22middle%22 fill=%22white%22>P</text></svg>" />
   {ga && <><script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>

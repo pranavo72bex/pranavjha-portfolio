@@ -2,14 +2,14 @@
 title: Live video consultation platform for remote appointments
 period: 2022 – 2024
 summary: End-to-end Flutter app for remote consultations, live on the App Store and Google Play.
-stack: [Flutter, Riverpod, Bloc, WebRTC, Twilio Video, CI/CD]
+stack: [Flutter, Riverpod, WebRTC, Twilio Video, CI/CD]
 order: 2
 ---
 ## Context
 A remote consultation product built with Japanese stakeholders in a distributed Agile team.
 
 ## Approach
-- Architected the app in Dart with Riverpod and Bloc, REST integration, and unit, widget and golden tests.
+- Architected the app in Dart with Riverpod, REST integration, and unit, widget and golden tests.
 - Owned the WebRTC layer on Twilio Programmable Video and maintained the CI/CD pipelines.
 
 ## Challenge

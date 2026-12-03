@@ -9,7 +9,7 @@ export const me = {
     { label: 'LinkedIn', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
     { label: 'Medium', href: 'https://medium.com/@pranav072bex' },
   ],
-  bio: 'Mobile engineer with 7+ years of experience designing, building and releasing production Android and iOS apps in Flutter, from first commit to App Store and Google Play release. I own the LLM integration and evaluation stack of an AI data-analysis agent used by Japanese enterprise customers. I have delivered 6+ production apps across healthcare, video consultation, e-commerce and media, and I contribute to open source, with 11 merged pull requests to the Flutter framework and Canonical\'s Ubuntu Desktop Installer.',
+  bio: 'Mobile engineer with 7+ years of experience solving product problems end to end. I fixed the native audio and video bugs in a live consultation app, made an enterprise AI agent measurable and regression-free across model upgrades, and shipped 6+ production apps across healthcare, video consultation, e-commerce and media. 11 merged pull requests to the Flutter framework and Canonical\'s Ubuntu Desktop Installer.',
 };
 export const stats = [
   ['7+', 'years shipping mobile apps'],
@@ -44,9 +44,9 @@ export const oss = [
   '10+ technical articles on Flutter and software engineering on Medium.',
 ];
 export const services = [
-  ['Flutter app development', 'Production Android and iOS apps from requirements to App Store and Google Play release.'],
-  ['LLM integration and evaluation', 'Add LLM features to a product and measure their accuracy with automated, repeatable evaluation.'],
-  ['Release and quality', 'CI/CD pipelines, automated testing and code review so releases stay predictable.'],
+  ['Apps that ship and hold up', 'I take a product from requirements to App Store and Google Play release, and keep it stable with tests and CI/CD.'],
+  ['Making AI answers reliable', 'I measure LLM accuracy with automated evaluation, then tune prompts and models until results are consistent.'],
+  ['Fixing hard bugs', 'Native, real-time and platform issues other people get stuck on, down to the plugin source when needed.'],
 ];
 export const highlights = [
   '1st place, company-wide internal hackathon at wesionaryTEAM',

@@ -9,10 +9,10 @@ export const me = {
     { label: 'LinkedIn', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
     { label: 'Medium', href: 'https://medium.com/@pranav072bex' },
   ],
-  bio: 'Mobile engineer with 5+ years of experience designing, building and releasing production Android and iOS apps in Flutter, from first commit to App Store and Google Play release. I own the LLM integration and evaluation stack of an AI data-analysis agent used by Japanese enterprise customers. I have delivered 6+ production apps across healthcare, video consultation, e-commerce and media, and I contribute to open source, with 11 merged pull requests to the Flutter framework and Canonical\'s Ubuntu Desktop Installer.',
+  bio: 'Mobile engineer with 7+ years of experience designing, building and releasing production Android and iOS apps in Flutter, from first commit to App Store and Google Play release. I own the LLM integration and evaluation stack of an AI data-analysis agent used by Japanese enterprise customers. I have delivered 6+ production apps across healthcare, video consultation, e-commerce and media, and I contribute to open source, with 11 merged pull requests to the Flutter framework and Canonical\'s Ubuntu Desktop Installer.',
 };
 export const stats = [
-  ['5+', 'years shipping mobile apps'],
+  ['7+', 'years shipping mobile apps'],
   ['6+', 'production apps released'],
   ['11', 'merged open-source PRs'],
   ['43', 'public repositories'],

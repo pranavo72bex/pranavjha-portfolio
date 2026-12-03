@@ -4,6 +4,8 @@
 
 > **Status:** private until launch. Planned domain: [pranavjha.com.np](https://pranavjha.com.np).
 
+<p align="center"><img src="docs/screenshot.png" alt="Home page of pranavjha.com.np" width="100%"></p>
+
 ## What is on the site
 
 **Pages**

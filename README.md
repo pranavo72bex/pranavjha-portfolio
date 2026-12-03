@@ -66,8 +66,7 @@ Every picture is the real site, built locally with analytics switched off.
 | **About** | Highlights, experience, open source, skills and education. |
 | **Projects** | Six case studies with context, approach, challenge and outcome, plus open-source repos from GitHub. |
 | **Writing** | Article titles, dates and topics from Medium. Each one links to the original. |
-| **Contact** | Email, social links and the CV. |
-| **CV** (`/cv`) | A print-friendly page. The **Save as PDF** button opens the browser's print dialog. |
+| **Contact** | Email, social links and a CV download. |
 
 Built in: SEO basics (titles, descriptions, canonical links, Open Graph tags, sitemap, `robots.txt`) and optional Google Analytics 4, switched on by one environment variable.
 
@@ -136,12 +135,12 @@ Only your own repos (not forks) with a description and more than 10 stars are sh
 
 | Path | What it is |
 | --- | --- |
-| [`src/pages`](src/pages) | Routes: home, about, projects, writing, contact, cv |
+| [`src/pages`](src/pages) | Routes: home, about, projects, writing, contact |
 | [`src/layouts`](src/layouts) | The shared page shell, head tags and analytics |
 | [`src/content/projects`](src/content/projects) | One Markdown case study per project |
 | [`src/data`](src/data) | CV data, plus the Medium and GitHub fetchers |
 | [`src/styles/global.css`](src/styles/global.css) | All styling, as plain CSS |
-| [`public`](public) | `CNAME` and `robots.txt` |
+| [`public`](public) | `CNAME`, `robots.txt` and the downloadable CV (`Pranav_Jha_CV.pdf`) |
 | [`docs/screenshots`](docs/screenshots) | The pictures used in this README |
 
 A project file needs this frontmatter:

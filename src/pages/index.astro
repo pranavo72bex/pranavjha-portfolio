@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { getPosts } from '../data/medium';
-import { me, stats, services } from '../data/cv';
+import { me, stats, services, highlights } from '../data/cv';
 const posts = (await getPosts()).slice(0, 3);
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
 ---
@@ -13,6 +13,8 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
   <p class="lead">{me.bio}</p>
   <div class="btns"><a class="btn p" href="/projects">View projects</a><a class="btn" href="/contact">Get in touch</a></div>
   <div class="stats">{stats.map(([n, l]) => <div><b>{n}</b>{l}</div>)}</div>
+  <h2>Highlights</h2>
+  <ul>{highlights.map(h => <li>{h}</li>)}</ul>
   <h2>Problems I solve</h2>
   <div class="cards">{services.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
   <h2>Selected work</h2>

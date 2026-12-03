@@ -23,7 +23,7 @@ few Markdown files, so updating it never means touching the layout.
 - **Fast.** Plain HTML and CSS, built ahead of time. No client-side framework.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
-- **Looks after itself.** Light and dark theme follow the system, and the layout holds down to a phone.
+- **Looks after itself.** One light theme, and the layout holds down to a phone.
 
 ## Screenshots
 
@@ -36,25 +36,21 @@ Every picture is the real site, built locally with analytics switched off.
       <br><sub><strong>Home</strong>: a bold wordmark, the pitch and two actions</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home-dark.png" alt="The same home page in dark mode">
-      <br><sub><strong>Dark mode</strong>: follows the system setting</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
       <img src="docs/screenshots/projects.png" alt="Projects list with descriptive titles and stack tags">
       <br><sub><strong>Projects</strong>: six pieces of work, each with its stack</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <img src="docs/screenshots/case-study.png" alt="A case study with context, approach, challenge and outcome">
       <br><sub><strong>Case study</strong>: context, approach, challenge, outcome</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
       <img src="docs/screenshots/about.png" alt="About page with highlights and experience">
       <br><sub><strong>About</strong>: highlights, experience, skills</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <img src="docs/screenshots/writing.png" alt="Writing page listing Medium articles with links">
       <br><sub><strong>Writing</strong>: titles and topics, each linking to Medium</sub>

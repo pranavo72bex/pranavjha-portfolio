@@ -14,7 +14,7 @@ const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/w
   <meta name="description" content={description} />
   <link rel="canonical" href={new URL(path, Astro.site)} />
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:url" content={new URL(path, Astro.site)} />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content={new URL("/social-preview.png", Astro.site)} /><meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Lexend:wght@400;500;600;700&display=swap" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%231d4ed8%22/><text x=%2216%22 y=%2224%22 font-size=%2220%22 font-family=%22sans-serif%22 font-weight=%22700%22 text-anchor=%22middle%22 fill=%22white%22>P</text></svg>" />
   {ga && <><script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>

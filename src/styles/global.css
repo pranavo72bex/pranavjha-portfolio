@@ -15,7 +15,8 @@ h2{font:500 13px var(--mono);color:var(--mute);margin:56px 0 0;padding-bottom:12
 h3{margin:0;font-size:1.1rem;font-weight:500}
 .lead{font-size:1.15rem;max-width:36em;margin:0}
 .eyebrow,.meta{font:13px var(--mono);color:var(--mute)}
-.mark{display:flex;align-items:flex-end;gap:clamp(12px,3vw,32px);margin:48px 0 40px;min-height:280px}
+.eyebrow{margin-bottom:8px}
+.mark{display:flex;align-items:flex-end;gap:clamp(12px,3vw,32px);margin:48px 0 56px;min-height:200px}
 .mark b{font:700 clamp(4rem,19vw,14rem)/.8 var(--sans);letter-spacing:-.05em;color:var(--acc)}
 .mark span{font:700 clamp(1.4rem,4.6vw,3.6rem)/1 var(--mono);color:var(--acc);width:2ch;word-break:break-all;padding-bottom:.4vw}
 .btns{display:flex;gap:12px;margin:28px 0 0;flex-wrap:wrap}
@@ -36,7 +37,7 @@ a.card:hover h3{color:var(--acc-ink)}
 .job{padding:20px 0;border-bottom:1px solid var(--line)}
 .job ul{padding-left:20px;margin:12px 0 0;max-width:46em}
 dl{display:grid;grid-template-columns:160px 1fr;gap:12px 24px;margin:20px 0 0}dt{font:13px var(--mono);color:var(--mute)}dd{margin:0}
-@media(max-width:480px){.bar .wrap{height:auto;min-height:64px;flex-wrap:wrap;padding-block:8px}}
+@media(max-width:480px){nav a:first-child{margin-left:0}.bar .wrap{height:auto;min-height:64px;flex-wrap:wrap;padding-block:8px}}
 @media(max-width:560px){.card > .meta{grid-column:1;grid-row:auto;text-align:left}dl{grid-template-columns:1fr;gap:2px}dt{margin-top:12px}nav a{margin-left:12px}}
 .prose{max-width:42em}.prose h2{font:500 1.3rem var(--sans);color:var(--fg);border:0;margin-top:36px}
 .prose pre{background:var(--fg);color:var(--bg);padding:16px;overflow:auto}.prose code{font-family:var(--mono);font-size:.9em}

@@ -1,13 +1,26 @@
 ---
 import Base from '../layouts/Base.astro';
 import { me } from '../data/cv';
+const gmail = `https://mail.google.com/mail/?view=cm&to=${me.email}&su=${encodeURIComponent('Hello Pranav')}`;
 ---
 <Base title="Contact">
   <h1>Contact</h1>
   <p class="lead">Open to mobile, Flutter and AI engineering work. Email is the fastest way to reach me.</p>
-  <div class="btns"><a class="btn p" href={`mailto:${me.email}`}>Email me</a><a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a></div>
+  <p class="email">{me.email}</p>
+  <div class="btns">
+    <a class="btn p" href={gmail} target="_blank" rel="noopener">Write in Gmail</a>
+    <button class="btn" id="copy" type="button">Copy email</button>
+    <a class="btn" href={`mailto:${me.email}`}>Other mail app</a>
+    <a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a>
+  </div>
+  <script is:inline define:vars={{ email: me.email }}>
+    document.getElementById('copy').onclick = async (e) => {
+      try { await navigator.clipboard.writeText(email); e.target.textContent = 'Copied'; }
+      catch { prompt('Copy my email', email); }
+    };
+  </script>
   <div class="cards" style="margin-top:28px">
-    <a class="card" href={`mailto:${me.email}`}><h3>Email</h3><p>{me.email}</p></a>
+    <a class="card" href={gmail} target="_blank" rel="noopener"><h3>Email</h3><p>{me.email}</p></a>
     {me.links.map(l => <a class="card" href={l.href}><h3>{l.label}</h3><p>{l.href.replace('https://', '')}</p></a>)}
   </div>
 </Base>

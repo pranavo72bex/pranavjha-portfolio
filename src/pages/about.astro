@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { me, jobs, skills, oss, highlights } from '../data/cv';
+---
+<Base title="About">
+  <h1>About</h1>
+  <p class="lead">{me.bio}</p>
+  <h2>Highlights</h2>
+  <ul>{highlights.map(h => <li>{h}</li>)}</ul>
+  <h2>Experience</h2>
+  {jobs.map(j => <div class="job"><h3>{j.title} · {j.org}</h3><div class="meta">{j.when}</div><ul>{j.points.map(p => <li>{p}</li>)}</ul></div>)}
+  <h2>Open source &amp; writing</h2>
+  <ul>{oss.map(o => <li>{o}</li>)}</ul>
+  <h2>Skills</h2>
+  <dl>{Object.entries(skills).map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>
+  <h2>Education</h2>
+  <p>BE, Electronics &amp; Communication Engineering, Institute of Engineering, Dharan (2015 – 2019). English, Nepali, Hindi.</p>
+</Base>

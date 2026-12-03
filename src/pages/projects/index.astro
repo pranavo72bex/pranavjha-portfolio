@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import { getRepos } from '../../data/github';
+import Base from '../../layouts/Base.astro';
+const repos = await getRepos();
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Projects">
+  <h1>Projects</h1>
+  <p class="lead">Products I have designed, built and released.</p>
+  <div class="cards" style="margin-top:28px">{projects.map(p => <a class="card" href={`/projects/${p.id}`}>
+    <h3>{p.data.title}</h3><div class="meta">{p.data.period}</div><p>{p.data.summary}</p>
+    <div class="tags">{p.data.stack.map(s => <span>{s}</span>)}</div></a>)}</div>
+  {repos.length > 0 && <><h2>Open source on GitHub</h2>
+  <div class="cards">{repos.map(r => <a class="card" href={r.url} target="_blank" rel="noopener"><h3>{r.name} ↗</h3><p>{r.desc}</p>
+    <div class="tags">{r.lang && <span>{r.lang}</span>}{r.stars > 0 && <span>★ {r.stars}</span>}</div></a>)}</div>
+  <p><a href="https://github.com/pranavo72bex">All repositories on GitHub</a></p></>}
+</Base>

@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { getPosts } from '../data/medium';
+import { me, stats, services } from '../data/cv';
+const posts = (await getPosts()).slice(0, 3);
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
+---
+<Base title={me.name}>
+  <div class="mark" aria-label={me.name}><b>pranav</b><span aria-hidden="true">Mo bi le</span></div>
+  <div class="eyebrow">{me.location}</div>
+  <h1>Flutter apps in production, and the LLM systems behind an AI data agent.</h1>
+  <p class="lead">{me.bio}</p>
+  <div class="btns"><a class="btn p" href="/projects">View projects</a><a class="btn" href="/contact">Get in touch</a></div>
+  <div class="stats">{stats.map(([n, l]) => <div><b>{n}</b>{l}</div>)}</div>
+  <h2>What I can do for you</h2>
+  <div class="cards">{services.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
+  <h2>Selected work</h2>
+  <div class="cards">{projects.map(p => <a class="card" href={`/projects/${p.id}`}><h3>{p.data.title}</h3><p>{p.data.summary}</p></a>)}</div>
+  {posts.length > 0 && <><h2>Writing</h2>
+  <div class="cards">{posts.map(p => <a class="card" href={p.link} target="_blank" rel="noopener"><h3>{p.title} ↗</h3><div class="meta">{p.date.toLocaleDateString('en', { dateStyle: 'long' })}</div></a>)}</div>
+  <p><a href="/writing">All articles</a></p></>}
+  <p style="margin-top:40px"><a class="btn p" href="/contact">Start a conversation</a> <a class="btn" href="/cv">Download CV</a></p>
+</Base>

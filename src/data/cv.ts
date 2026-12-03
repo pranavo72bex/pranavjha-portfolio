@@ -9,7 +9,7 @@ export const me = {
     { label: 'LinkedIn', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
     { label: 'Medium', href: 'https://medium.com/@pranav072bex' },
   ],
-  bio: 'Mobile engineer with 5+ years of experience building and releasing production Android and iOS apps in Flutter, from first commit to App Store and Google Play. I own the LLM integration and evaluation stack of an AI data-analysis agent used by Japanese enterprise customers.',
+  bio: 'Mobile engineer with 5+ years of experience designing, building and releasing production Android and iOS apps in Flutter, from first commit to App Store and Google Play release. I own the LLM integration and evaluation stack of an AI data-analysis agent used by Japanese enterprise customers. I have delivered 6+ production apps across healthcare, video consultation, e-commerce and media, and I contribute to open source, with 11 merged pull requests to the Flutter framework and Canonical\'s Ubuntu Desktop Installer.',
 };
 export const stats = [
   ['5+', 'years shipping mobile apps'],
@@ -32,15 +32,15 @@ export const jobs = [
 ];
 export const skills: Record<string, string> = {
   Languages: 'Dart, Kotlin, Python, TypeScript, JavaScript, Go, C/C++',
-  Frameworks: 'Flutter, Android SDK, REST, WebRTC (Twilio Video), Next.js, NestJS, Node.js, Riverpod, Bloc, Chart.js, pandas',
-  'AI & LLM': 'LLM app architecture, OpenAI API, evaluation and semantic scoring, DA-Code, prompt engineering',
-  Practices: 'Clean architecture, SOLID, MVVM, code review, unit/widget/golden tests, CI/CD, i18n & L10n, mobile security',
-  Infrastructure: 'PostgreSQL, MySQL, MongoDB, Firebase, Docker, GitHub Actions, Linux',
+  'AI & LLM systems': 'LLM application architecture, OpenAI API, evaluation frameworks & semantic scoring, benchmark integration (DA-Code), prompt engineering, AI-assisted development',
+  Practices: 'Clean architecture, SOLID, MVVM, Git, code review, unit / widget / golden testing, CI/CD, Agile / Scrum, App Store & Google Play release, i18n & L10n, mobile security, secure authentication, remote collaboration',
+  Frameworks: 'Flutter (Android, iOS), Android SDK, REST APIs, WebRTC (Twilio Video), Next.js, NestJS, Node.js, Riverpod, Bloc, Chart.js, pandas',
+  Infrastructure: 'PostgreSQL, MySQL, MongoDB, Firebase, Docker, GitHub Actions, Jira, Linux',
 };
 export const oss = [
   '2 merged pull requests in the Flutter framework (Material TimePicker fixes).',
   '9 pull requests in Canonical\'s Ubuntu Desktop Installer, including the flutter_lints 2.0 migration.',
-  'Accepted fixes to flutter_dotenv, readmore and VideoCompress.',
+  'Accepted fixes to flutter_dotenv, readmore and VideoCompress. Maintainer of 43 public GitHub repositories.',
   '10+ technical articles on Flutter and software engineering on Medium.',
 ];
 export const services = [

@@ -23,7 +23,7 @@ few Markdown files, so updating it never means touching the layout.
 - **Fast.** Plain HTML and CSS, built ahead of time. No client-side framework.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
-- **Looks after itself.** One light theme, and the layout holds down to a phone.
+- **Looks after itself.** One light theme, and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
 
 ## Screenshots
 
@@ -68,7 +68,7 @@ Every picture is the real site, built locally with analytics switched off.
 | **Writing** | Article titles, dates and topics from Medium. Each one links to the original. |
 | **Contact** | Email, social links and a CV download. |
 
-Built in: SEO basics (titles, descriptions, canonical links, Open Graph tags, sitemap, `robots.txt`) and optional Google Analytics 4, switched on by one environment variable.
+Built in: SEO basics (titles, descriptions, canonical links, Open Graph tags, `Person`, `WebSite` and breadcrumb structured data, sitemap), a `robots.txt` that blocks AI training crawlers but allows search bots, an `llms.txt` summary for AI tools, a skip-to-content link, and optional Google Analytics 4, switched on by one environment variable.
 
 ## How content works
 
@@ -140,7 +140,7 @@ Only your own repos (not forks) with a description and more than 10 stars are sh
 | [`src/content/projects`](src/content/projects) | One Markdown case study per project |
 | [`src/data`](src/data) | CV data, plus the Medium and GitHub fetchers |
 | [`src/styles/global.css`](src/styles/global.css) | All styling, as plain CSS |
-| [`public`](public) | `CNAME`, `robots.txt` and the downloadable CV (`Pranav_Jha_CV.pdf`) |
+| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt` and the downloadable CV (`Pranav_Jha_CV.pdf`) |
 | [`docs/screenshots`](docs/screenshots) | The pictures used in this README |
 
 A project file needs this frontmatter:

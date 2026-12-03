@@ -134,7 +134,7 @@ Some posts are published through `articles.wesionary.team`. The site only links 
 The lists refresh on a build. Push a commit, run the workflow, or wait for the daily build.
 
 **Why is a GitHub repo missing from Projects?**
-Forks, repos without a description and your profile README repo are left out on purpose.
+Only your own repos (not forks) with a description and more than 10 stars are shown.
 
 ## For developers
 

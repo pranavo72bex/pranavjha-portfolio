@@ -23,7 +23,7 @@ few Markdown files, so updating it never means touching the layout.
 - **Fast.** Plain HTML and CSS, built ahead of time. No client-side framework.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
-- **Looks after itself.** One light theme, and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
+- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (CSS-only texture, no image files), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
 
 ## Screenshots
 
@@ -32,7 +32,7 @@ Every picture is the real site, built locally with analytics switched off.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home.png" alt="Home page with a large red wordmark on a sage background">
+      <img src="docs/screenshots/home.png" alt="Home page with a hand-lettered signature, headline and current-role panel on cream lokta-style paper">
       <br><sub><strong>Home</strong>: a bold wordmark, the pitch and two actions</sub>
     </td>
     <td align="center" width="50%">
@@ -68,7 +68,7 @@ Every picture is the real site, built locally with analytics switched off.
 | **Writing** | Article titles, dates and topics from Medium. Each one links to the original. |
 | **Contact** | Email, social links and a CV download. |
 
-Built in: SEO basics (titles, descriptions, canonical links, Open Graph tags, `Person`, `WebSite` and breadcrumb structured data, sitemap), a `robots.txt` that blocks AI training crawlers but allows search bots, an `llms.txt` summary for AI tools, a skip-to-content link, and optional Google Analytics 4, switched on by one environment variable.
+Built in: SEO basics (titles, descriptions, canonical links, Open Graph tags, `Person`, `WebSite`, breadcrumb and project `CreativeWork` structured data, sitemap), a `robots.txt` that blocks AI training crawlers but allows search bots, an `llms.txt` summary for AI tools, a skip-to-content link, and optional Google Analytics 4, switched on by one environment variable.
 
 ## How content works
 

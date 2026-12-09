@@ -7,14 +7,24 @@ const posts = (await getPosts()).slice(0, 3);
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
 ---
 <Base title={me.name}>
-  <div class="mark"><b>pranav</b><span aria-hidden="true">Mo bi le</span></div>
-  <div class="eyebrow">{me.location}</div>
-  <h1>I solve product problems with mobile apps and AI systems.</h1>
-  <p class="lead">{me.bio}</p>
-  <div class="btns"><a class="btn p" href="/projects">View projects</a><a class="btn" href="/contact">Get in touch</a></div>
+  <div class="mark" aria-hidden="true"><b>Pranav Jha</b><span>Mobile engineer · Flutter &amp; AI · {me.location}</span></div>
+  <div class="hero">
+    <div>
+      <h1>I solve product problems with mobile apps and AI systems.</h1>
+      <p class="lead">{me.bio}</p>
+      <div class="btns"><a class="btn p" href="/projects">View projects</a><a class="btn" href="/contact">Get in touch</a></div>
+    </div>
+    <aside class="now" aria-label="Current role">
+      <div class="meta">Currently</div>
+      <h3>{jobs[0].title}</h3>
+      <p>{jobs[0].org} · {jobs[0].when}</p>
+      <div class="meta">Availability</div>
+      <p>Open to Flutter, mobile and AI engineering roles.</p>
+      <a class="meta" href="/Pranav_Jha_CV.pdf" download>Download CV ↓</a>
+    </aside>
+  </div>
   <div class="stats">{stats.map(([n, l]) => <div><b>{n}</b>{l}</div>)}</div>
   <h2>Highlights</h2>
-  <p>I solve product problems with mobile apps and AI systems. Here is the track record so far.</p>
   <ul>{highlights.map(h => <li>{h}</li>)}</ul>
   <h2>Recent experience</h2>
   {jobs.slice(0, 2).map(j => <div class="job"><h3>{j.title} · {j.org}</h3><div class="meta">{j.when}</div><ul>{j.points.map(p => <li>{p}</li>)}</ul></div>)}

@@ -8,8 +8,9 @@ const { p } = Astro.props;
 const { Content } = await render(p);
 const url = encodeURIComponent(new URL(`/projects/${p.id}`, Astro.site).href);
 const text = encodeURIComponent(p.data.title);
+const extraLd = { '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.data.title, description: p.data.summary, url: new URL(`/projects/${p.id}`, Astro.site).href, keywords: p.data.stack.join(', '), author: { '@id': new URL('/#person', Astro.site).href } };
 ---
-<Base type="article" title={p.data.title} description={p.data.summary}>
+<Base type="article" title={p.data.title} description={p.data.summary} extraLd={extraLd}>
   <a class="meta" href="/projects">← Projects</a>
   <h1>{p.data.title}</h1>
   <div class="meta">{p.data.period}</div>

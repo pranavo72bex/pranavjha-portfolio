@@ -1,6 +1,7 @@
 ---
 import { me } from '../data/cv';
 const gmail = `https://mail.google.com/mail/?view=cm&to=${me.email}&su=${encodeURIComponent('Hello Pranav')}`;
+const brand = { GitHub: '#000', LinkedIn: '#0a66c2', Medium: '#000' };
 ---
 <footer class="wrap foot" id="contact">
   <h2 style="margin-top:0;border:0;padding:0">Contact</h2>
@@ -9,6 +10,7 @@ const gmail = `https://mail.google.com/mail/?view=cm&to=${me.email}&su=${encodeU
     <a class="btn p" href={gmail} target="_blank" rel="noopener">Write in Gmail</a>
     <a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a>
   </div>
-  <div class="btns">{me.links.map(l => <a class="btn" href={l.href} target="_blank" rel="noopener">{l.label} <span class="meta">{l.href.split('/').pop()}</span> ↗</a>)}</div>
+  <div class="btns">{me.links.map(l => <a class="btn brand" style={`--brand:${brand[l.label]}`} href={l.href} target="_blank" rel="noopener">{l.label} ↗</a>)}</div>
   <p>© {new Date().getFullYear()} {me.name} · {me.location}</p>
 </footer>
+<style>.brand{background:var(--brand);border-color:var(--brand);color:#fff}.brand:hover{background:var(--brand);color:#fff;filter:brightness(1.25)}</style>

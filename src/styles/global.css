@@ -1,6 +1,6 @@
-:root{--paper:#ffe6b0;--seal:#b8402c;--shade:#cdb585;--fg:#17130f;--mute:#4a3a26;--line:rgba(28,23,18,.22);--serif:Kalam,"Noto Sans Devanagari",cursive;--sans:Kalam,"Noto Sans Devanagari",cursive;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;--hand:Kalam,cursive;}
+:root{--paper:#dec99b;--seal:#b8402c;--shade:#cdb585;--fg:#17130f;--mute:#4a3a26;--line:rgba(28,23,18,.22);--serif:Kalam,"Noto Sans Devanagari",cursive;--sans:Kalam,"Noto Sans Devanagari",cursive;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;--hand:Kalam,cursive;}
 *{box-sizing:border-box}
-html{scroll-padding-block-start:16px;background:var(--paper) url(/paper.jpg) 0 0/1000px 1000px}
+html{scroll-padding-block-start:16px;background:var(--paper) image-set(url(/paper-1x.webp) 1x,url(/paper.webp) 2x) 0 0/1000px 1000px}
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(110,85,45,.28))}
 body{margin:0;min-height:100vh;color:var(--fg);font:400 1.22rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 h1,h3{text-wrap:balance}p,li{text-wrap:pretty}

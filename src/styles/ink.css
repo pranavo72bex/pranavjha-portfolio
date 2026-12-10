@@ -34,3 +34,4 @@ h1 + .meta,h1 ~ .meta{display:block;margin-top:14px}
 main > p.meta{margin-top:24px}
 main > .tags{margin-top:14px}
 .foot{padding-inline:0;max-width:904px;width:calc(100% - 56px)}
+.bar,main,.foot{filter:url(#ink)}

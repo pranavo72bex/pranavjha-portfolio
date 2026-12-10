@@ -23,3 +23,14 @@ h3{line-height:1.3}
 .job .meta{display:block;margin-bottom:8px}
 .card p{margin-top:10px}
 .now h3{margin:8px 0 4px}
+.stats b{margin-bottom:8px}
+.stats > div{line-height:1.5}
+main > .tags{margin-top:12px}
+h1 + .meta,h1 ~ .meta{display:block;margin-top:14px}
+.job h3{margin-bottom:10px}
+.job .meta{margin-bottom:12px}
+.job ul{margin-top:14px}
+.foot{padding-inline:28px}
+main > p.meta{margin-top:24px}
+main > .tags{margin-top:14px}
+.foot{padding-inline:0;max-width:904px;width:calc(100% - 56px)}

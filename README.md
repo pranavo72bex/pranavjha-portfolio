@@ -20,10 +20,10 @@ few Markdown files, so updating it never means touching the layout.
 
 ## Why this site
 
-- **Fast.** Plain HTML and CSS, built ahead of time. No client-side framework.
+- **Fast.** Plain HTML and CSS, built ahead of time, with the stylesheet inlined. No client-side framework and no web fonts: text uses the system's handwriting fonts (Chalkboard SE on Mac, Segoe Print on Windows), so there is no font download and no swap.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
-- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (one baked paper texture), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
+- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (one 10 KB AVIF paper texture, with a 16 KB WebP fallback, preloaded so the background never flashes), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
 
 ## Screenshots
 
@@ -141,7 +141,7 @@ Only your own repos (not forks) with a description and more than 10 stars are sh
 | [`src/data`](src/data) | CV data, plus the Medium and GitHub fetchers |
 | [`src/components`](src/components) | Header and Footer |
 | [`src/styles`](src/styles) | Plain CSS, imported in order: `base`, `components`, `editorial`, `ink` |
-| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt` and the downloadable CV (`Pranav_Jha_CV.pdf`) |
+| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt`, the downloadable CV (`Pranav_Jha_CV.pdf`), the paper texture (`paper.avif`, `paper.webp`), the red ink divider SVGs and the social preview |
 | [`docs/screenshots`](docs/screenshots) | The pictures used in this README |
 
 A project file needs this frontmatter:

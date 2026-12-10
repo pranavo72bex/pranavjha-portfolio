@@ -36,7 +36,7 @@ Every picture is the real site, built locally with analytics switched off.
       <br><sub><strong>Home</strong>: a bold wordmark, the pitch and two actions</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/projects.jpg?v=3" alt="Projects list with descriptive titles and stack tags">
+      <img src="docs/screenshots/projects-list.jpg" alt="Projects list with descriptive titles and stack tags">
       <br><sub><strong>Projects</strong>: six pieces of work, each with its stack</sub>
     </td>
   </tr>

@@ -20,7 +20,7 @@ few Markdown files, so updating it never means touching the layout.
 
 ## Why this site
 
-- **Fast.** Plain HTML and CSS, built ahead of time, with the stylesheet inlined. No client-side framework and no web fonts: text uses the system's handwriting fonts (Chalkboard SE on Mac, Segoe Print on Windows), so there is no font download and no swap.
+- **Fast.** Plain HTML and CSS, built ahead of time, with the stylesheet inlined. No client-side framework and no web fonts: text uses the system's newspaper serif (Georgia, falling back to Times New Roman), so there is no font download and no swap.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
 - **Looks after itself.** One light theme styled as ink on Nepali lokta paper (one 14 KB WebP paper tile, preloaded, with no fixed, blended or filtered layers, so scrolling stays smooth), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
@@ -32,7 +32,7 @@ Every picture is the real site, built locally with analytics switched off.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home.jpg?v=13" alt="Home page with a hand-lettered signature, headline and current-role panel on cream lokta-style paper">
+      <img src="docs/screenshots/home.jpg?v=13" alt="Home page with a Devanagari signature, headline and current-role panel on cream lokta-style paper">
       <br><sub><strong>Home</strong>: a bold wordmark, the pitch and two actions</sub>
     </td>
     <td align="center" width="50%">

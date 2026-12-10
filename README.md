@@ -139,7 +139,8 @@ Only your own repos (not forks) with a description and more than 10 stars are sh
 | [`src/layouts`](src/layouts) | The shared page shell, head tags and analytics |
 | [`src/content/projects`](src/content/projects) | One Markdown case study per project |
 | [`src/data`](src/data) | CV data, plus the Medium and GitHub fetchers |
-| [`src/styles/global.css`](src/styles/global.css) | All styling, as plain CSS |
+| [`src/components`](src/components) | Header and Footer |
+| [`src/styles`](src/styles) | Plain CSS, imported in order: `base`, `components`, `editorial`, `ink` |
 | [`public`](public) | `CNAME`, `robots.txt`, `llms.txt` and the downloadable CV (`Pranav_Jha_CV.pdf`) |
 | [`docs/screenshots`](docs/screenshots) | The pictures used in this README |
 

@@ -1,0 +1,9 @@
+---
+import { me } from '../data/cv';
+const path = Astro.url.pathname;
+const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/writing', 'Writing'], ['/contact', 'Contact']];
+---
+<header class="bar"><div class="wrap">
+  <a class="brand" href="/" lang="ne" aria-label={me.name}>प्रणव झा</a>
+  <nav aria-label="Main">{nav.map(([h, l]) => <a href={h} aria-current={(h === '/' ? path === '/' : path.startsWith(h)) ? 'page' : undefined}>{l}</a>)}</nav>
+</div></header>

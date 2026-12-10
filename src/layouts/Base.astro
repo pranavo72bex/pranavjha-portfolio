@@ -1,6 +1,11 @@
 ---
 import { me } from '../data/cv';
-import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/base.css';
+import '../styles/components.css';
+import '../styles/editorial.css';
+import '../styles/ink.css';
 const { type = 'website', title, extraLd, description ='Mobile engineer who solves product problems with Flutter apps and AI systems. 7+ years, 6+ production apps, based in Kathmandu.' } = Astro.props;
 const path = Astro.url.pathname;
 const ga = import.meta.env.PUBLIC_GA_ID;
@@ -14,7 +19,6 @@ const ld = [
 const segs = path.split('/').filter(Boolean);
 if (segs.length) ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ name: 'Home', href: '/' }, ...segs.map((x, i) => ({ name: i === segs.length - 1 ? title : x[0].toUpperCase() + x.slice(1), href: '/' + segs.slice(0, i + 1).join('/') }))].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.href, Astro.site).href })) });
 if (extraLd) ld.push(extraLd);
-const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/writing', 'Writing'], ['/contact', 'Contact']];
 ---
 <!doctype html>
 <html lang="en">
@@ -38,11 +42,8 @@ const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/w
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="bar"><div class="wrap">
-    <a class="brand" href="/" lang="ne" aria-label={me.name}>प्रणव झा</a>
-    <nav aria-label="Main">{nav.map(([h, l]) => <a href={h} aria-current={(h === '/' ? path === '/' : path.startsWith(h)) ? 'page' : undefined}>{l}</a>)}</nav>
-  </div></header>
+  <Header />
   <main id="main" class="wrap"><slot /></main>
-  <footer class="wrap foot">© {new Date().getFullYear()} {me.name} · {me.location}</footer>
+  <Footer />
 </body>
 </html>

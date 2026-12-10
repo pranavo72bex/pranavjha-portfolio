@@ -1,6 +1,6 @@
 :root{--paper:#dec99b;--seal:#b8402c;--shade:#cdb585;--fg:#17130f;--mute:#4a3a26;--line:rgba(28,23,18,.22);--serif:"Chalkboard SE","Segoe Print","Comic Sans MS","Kohinoor Devanagari","Devanagari Sangam MN","Nirmala UI","Noto Sans Devanagari",sans-serif;--sans:"Chalkboard SE","Segoe Print","Comic Sans MS","Kohinoor Devanagari","Devanagari Sangam MN","Nirmala UI","Noto Sans Devanagari",sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--hand:"Chalkboard SE","Segoe Print","Comic Sans MS","Kohinoor Devanagari","Devanagari Sangam MN","Nirmala UI","Noto Sans Devanagari",sans-serif;}
 *{box-sizing:border-box}
-html{scroll-padding-block-start:16px;background:var(--paper) image-set(url(/paper-1x.webp) 1x,url(/paper.webp) 2x) 0 0/1000px 1000px}
+html{scroll-padding-block-start:16px;background:var(--paper) url(/paper.webp) 0 0/1000px 1000px;background-image:image-set(url(/paper.avif) type("image/avif"),url(/paper.webp) type("image/webp"))}
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(110,85,45,.28))}
 body{margin:0;min-height:100vh;color:var(--fg);font:400 1.22rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 h1,h3{text-wrap:balance}p,li{text-wrap:pretty}

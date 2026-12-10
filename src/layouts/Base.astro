@@ -33,7 +33,10 @@ if (extraLd) ld.push(extraLd);
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content={type} /><meta property="og:url" content={new URL(path, Astro.site)} />
   <meta property="og:image" content={new URL("/social-preview.jpg", Astro.site)} /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="640" /><meta property="og:image:alt" content="Pranav Jha, mobile engineer" />
   <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content={new URL("/social-preview.jpg", Astro.site)} />
-  <link rel="preload" as="image" type="image/webp" href="/paper.webp" fetchpriority="high" /><style is:inline>html{background:#dec99b}</style><meta name="theme-color" content="#dcc698" /><meta property="og:image:type" content="image/jpeg" /><link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@700&text=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%B5%E0%A4%9D%E0%A4%BE%E0%A5%A6%E0%A5%A7%E0%A5%A8%E0%A5%A9%E0%A5%AA%E0%A5%AB%E0%A5%AC%E0%A5%AD%E0%A5%AE%E0%A5%AF%E0%A5%A5&display=swap" />
+  <style is:inline>html{background:#efe3c8}</style><meta name="theme-color" content="#efe3c8" /><meta property="og:image:type" content="image/jpeg" /><link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="icon" href="/icon.png" type="image/png" sizes="180x180" />
   {ga && <><script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>

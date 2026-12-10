@@ -20,10 +20,10 @@ few Markdown files, so updating it never means touching the layout.
 
 ## Why this site
 
-- **Fast.** Plain HTML and CSS, built ahead of time, with the stylesheet inlined. No client-side framework and no web fonts: text uses the system's newspaper serif (Georgia, falling back to Times New Roman), so there is no font download and no swap.
+- **Fast.** Plain HTML and CSS, built ahead of time, with the stylesheet inlined. No client-side framework. Text is set in Crimson Pro (Google Fonts, `display=swap`, Georgia as fallback), and the Devanagari signature loads a font subset of a few glyphs.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
-- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (one 14 KB WebP paper tile, preloaded, with no fixed, blended or filtered layers, so scrolling stays smooth), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
+- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (paper fibres and grain are small tiled inline SVG backgrounds with no image request, no fixed or full-screen filter layers, and ink blending confined to an isolated `main`, so scrolling stays smooth), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
 
 ## Screenshots
 
@@ -32,27 +32,27 @@ Every picture is the real site, built locally with analytics switched off.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home.jpg?v=14" alt="Home page with a Devanagari signature, headline and current-role panel on cream lokta-style paper">
+      <img src="docs/screenshots/home.jpg?v=15" alt="Home page with a Devanagari signature, headline and current-role panel on cream lokta-style paper">
       <br><sub><strong>Home</strong>: a bold wordmark, the pitch and two actions</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/projects-list.jpg?v=14" alt="Projects list with descriptive titles and stack tags">
+      <img src="docs/screenshots/projects-list.jpg?v=15" alt="Projects list with descriptive titles and stack tags">
       <br><sub><strong>Projects</strong>: six pieces of work, each with its stack</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/case-study.jpg?v=14" alt="A case study with context, approach, challenge and outcome">
+      <img src="docs/screenshots/case-study.jpg?v=15" alt="A case study with context, approach, challenge and outcome">
       <br><sub><strong>Case study</strong>: context, approach, challenge, outcome</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/about.jpg?v=14" alt="About page with highlights and experience">
+      <img src="docs/screenshots/about.jpg?v=15" alt="About page with highlights and experience">
       <br><sub><strong>About</strong>: highlights, experience, skills</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/writing.jpg?v=14" alt="Writing page listing Medium articles with links">
+      <img src="docs/screenshots/writing.jpg?v=15" alt="Writing page listing Medium articles with links">
       <br><sub><strong>Writing</strong>: titles and topics, each linking to Medium</sub>
     </td>
   </tr>
@@ -141,7 +141,7 @@ Only your own repos (not forks) with a description and more than 10 stars are sh
 | [`src/data`](src/data) | CV data, plus the Medium and GitHub fetchers |
 | [`src/components`](src/components) | Header and Footer |
 | [`src/styles`](src/styles) | Plain CSS, imported in order: `base`, `components`, `editorial`, `ink` |
-| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt`, the downloadable CV (`Pranav_Jha_CV.pdf`), the paper tile (`paper.webp`), the red ink divider SVGs and the social preview |
+| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt`, the downloadable CV (`Pranav_Jha_CV.pdf`), the red ink divider SVGs and the social preview |
 | [`docs/screenshots`](docs/screenshots) | The pictures used in this README |
 
 A project file needs this frontmatter:

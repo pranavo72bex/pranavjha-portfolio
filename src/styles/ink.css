@@ -11,4 +11,6 @@ a,a:hover{text-decoration-color:var(--seal)}
 body{font-style:italic;font-weight:700}
 .eyebrow,.meta,dt,.tags span,.btn,nav,.bar .wrap,.foot,.stats > div,.mark span,.prose code,.prose pre,.email{font-style:normal}
 .eyebrow,.meta,dt,.tags span,.btn,nav,.bar .wrap,.foot,.stats > div,.mark span,.email{font-weight:400}
-p,li,dd,.lead,h1,h2,h3,.brand,.mark b{-webkit-text-stroke:.4px currentColor}
+p,li,dd,.lead{-webkit-text-stroke:.75px currentColor}
+h1,h2,h3,.mark b{-webkit-text-stroke:1.2px currentColor}
+.brand{-webkit-text-stroke:.5px currentColor}

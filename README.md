@@ -14,8 +14,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
 A fast, quiet portfolio for hiring teams and clients. It leads with a clear
-introduction, shows six case studies with outcomes, and makes it easy to get
-in touch or download a CV. Most of the content comes from one data file and a
+introduction, shows six case studies with outcomes, and puts contact details
+and a CV download in the footer of every page. Most of the content comes from one data file and a
 few Markdown files, so updating it never means touching the layout.
 
 ## Why this site
@@ -33,7 +33,7 @@ Every picture is the real site, built locally with analytics switched off.
   <tr>
     <td align="center" width="50%">
       <img src="docs/screenshots/home.jpg?v=16" alt="Home page with a Devanagari signature, headline and current-role panel on cream lokta-style paper">
-      <br><sub><strong>Home</strong>: a bold wordmark, the pitch and two actions</sub>
+      <br><sub><strong>Home</strong>: a bold wordmark, the pitch and the current role</sub>
     </td>
     <td align="center" width="50%">
       <img src="docs/screenshots/projects-list.jpg?v=16" alt="Projects list with descriptive titles and stack tags">
@@ -62,11 +62,12 @@ Every picture is the real site, built locally with analytics switched off.
 
 | Page | What it shows |
 | --- | --- |
-| **Home** | Introduction, key numbers, services, selected work, latest articles, and calls to action. |
+| **Home** | Introduction, key numbers, services, selected work, three pinned Medium articles, and a link to the footer contact. |
 | **About** | Highlights, experience, open source, skills and education. |
 | **Projects** | Six case studies with context, approach, challenge and outcome, plus open-source repos from GitHub. |
 | **Writing** | Article titles, dates and topics from Medium. Each one links to the original. |
-| **Contact** | Email, social links and a CV download. |
+
+**Footer (every page):** email, Write in Gmail, Download CV, and GitHub, LinkedIn and Medium buttons. There is no separate contact page.
 
 Built in: SEO basics (titles, descriptions, canonical links, Open Graph tags, `Person`, `WebSite`, breadcrumb and project `CreativeWork` structured data, sitemap), a `robots.txt` that blocks AI training crawlers but allows search bots, an `llms.txt` summary for AI tools, a skip-to-content link, and optional Google Analytics 4, switched on by one environment variable.
 
@@ -74,9 +75,9 @@ Built in: SEO basics (titles, descriptions, canonical links, Open Graph tags, `P
 
 | To change | Edit |
 | --- | --- |
-| Bio, experience, skills, services, links | `src/data/cv.ts` |
+| Bio, experience, skills, services, links, pinned home articles | `src/data/cv.ts` |
 | Add or edit a project | a `.md` file in `src/content/projects/` |
-| Medium articles | nothing, fetched from the Medium feed at build time |
+| Writing page articles | nothing, fetched from the Medium feed at build time |
 | GitHub repos | nothing, fetched from the GitHub API at build time |
 
 ```mermaid
@@ -135,7 +136,7 @@ Only your own repos (not forks) with a description and more than 10 stars are sh
 
 | Path | What it is |
 | --- | --- |
-| [`src/pages`](src/pages) | Routes: home, about, projects, writing, contact |
+| [`src/pages`](src/pages) | Routes: home, about, projects, writing |
 | [`src/layouts`](src/layouts) | The shared page shell, head tags and analytics |
 | [`src/content/projects`](src/content/projects) | One Markdown case study per project |
 | [`src/data`](src/data) | CV data, plus the Medium and GitHub fetchers |

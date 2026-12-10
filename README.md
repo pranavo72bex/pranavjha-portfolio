@@ -23,7 +23,7 @@ few Markdown files, so updating it never means touching the layout.
 - **Fast.** Plain HTML and CSS, built ahead of time, with the stylesheet inlined. No client-side framework and no web fonts: text uses the system's handwriting fonts (Chalkboard SE on Mac, Segoe Print on Windows), so there is no font download and no swap.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
-- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (the paper is drawn in CSS with SVG noise filters, so there is no background image to load), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
+- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (the paper is one inline SVG noise tile in CSS, so there is no background image to load, and no fixed or blended layers to slow scrolling), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
 
 ## Screenshots
 
@@ -32,27 +32,27 @@ Every picture is the real site, built locally with analytics switched off.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home.jpg?v=10" alt="Home page with a hand-lettered signature, headline and current-role panel on cream lokta-style paper">
+      <img src="docs/screenshots/home.jpg?v=11" alt="Home page with a hand-lettered signature, headline and current-role panel on cream lokta-style paper">
       <br><sub><strong>Home</strong>: a bold wordmark, the pitch and two actions</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/projects-list.jpg?v=10" alt="Projects list with descriptive titles and stack tags">
+      <img src="docs/screenshots/projects-list.jpg?v=11" alt="Projects list with descriptive titles and stack tags">
       <br><sub><strong>Projects</strong>: six pieces of work, each with its stack</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/case-study.jpg?v=10" alt="A case study with context, approach, challenge and outcome">
+      <img src="docs/screenshots/case-study.jpg?v=11" alt="A case study with context, approach, challenge and outcome">
       <br><sub><strong>Case study</strong>: context, approach, challenge, outcome</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/about.jpg?v=10" alt="About page with highlights and experience">
+      <img src="docs/screenshots/about.jpg?v=11" alt="About page with highlights and experience">
       <br><sub><strong>About</strong>: highlights, experience, skills</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/writing.jpg?v=10" alt="Writing page listing Medium articles with links">
+      <img src="docs/screenshots/writing.jpg?v=11" alt="Writing page listing Medium articles with links">
       <br><sub><strong>Writing</strong>: titles and topics, each linking to Medium</sub>
     </td>
   </tr>

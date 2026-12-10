@@ -1,5 +1,4 @@
 body{--fg:#1d130c}
-h1,h2,h3,.mark b{text-shadow:0 0 .6px rgba(29,19,12,.55)}
 .bar,.mark,h2,.stats,.card,.job,.prose h2{border-color:var(--seal)}
 .stats > div,.now{border-color:var(--seal)}
 .bar,.mark,h2,.card,.job,.prose h2{border-bottom-width:3px;border-image:url(/line-h.svg) 0 0 3 0 stretch}

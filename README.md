@@ -23,7 +23,7 @@ few Markdown files, so updating it never means touching the layout.
 - **Fast.** Plain HTML and CSS, built ahead of time. No client-side framework.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
-- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (CSS-only texture, no image files), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
+- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (one baked paper texture), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
 
 ## Screenshots
 

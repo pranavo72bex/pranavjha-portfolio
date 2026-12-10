@@ -29,17 +29,18 @@ const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/w
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content={type} /><meta property="og:url" content={new URL(path, Astro.site)} />
   <meta property="og:image" content={new URL("/social-preview.png", Astro.site)} /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="640" /><meta property="og:image:alt" content="Pranav Jha, mobile engineer" />
   <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content={new URL("/social-preview.png", Astro.site)} />
-  <meta name="theme-color" content="#efe2bd" /><meta property="og:image:type" content="image/png" /><link rel="sitemap" href="/sitemap-index.xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <meta name="theme-color" content="#dcc698" /><meta property="og:image:type" content="image/png" /><link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="icon" href="/icon.png" type="image/png" sizes="180x180" />
   {ga && <><script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>
   <script is:inline define:vars={{ ga }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',ga);</script></>}
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ink" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="9" result="g"/><feDisplacementMap in="d" in2="g" scale="1.4" result="e"/><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="3" seed="5" result="s"/><feColorMatrix in="s" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 7.2" result="m"/><feComposite in="e" in2="m" operator="in"/></filter></svg>
   <a class="skip" href="#main">Skip to content</a>
   <header class="bar"><div class="wrap">
-    <a class="brand" href="/">{me.name}</a>
+    <a class="brand" href="/" lang="ne" aria-label={me.name}>प्रणव झा</a>
     <nav aria-label="Main">{nav.map(([h, l]) => <a href={h} aria-current={(h === '/' ? path === '/' : path.startsWith(h)) ? 'page' : undefined}>{l}</a>)}</nav>
   </div></header>
   <main id="main" class="wrap"><slot /></main>

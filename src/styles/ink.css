@@ -8,3 +8,7 @@ h1,h2,h3,.mark b{text-shadow:0 0 .6px rgba(29,19,12,.55)}
 .foot{border-image:url(/line-h.svg) 3 0 0 0 stretch}
 @media(max-width:820px){.now{border-image:url(/line-h.svg) 3 0 0 0 stretch}}
 a,a:hover{text-decoration-color:var(--seal)}
+body{font-style:italic;font-weight:700}
+.eyebrow,.meta,dt,.tags span,.btn,nav,.bar .wrap,.foot,.stats > div,.mark span,.prose code,.prose pre,.email{font-style:normal}
+.eyebrow,.meta,dt,.tags span,.btn,nav,.bar .wrap,.foot,.stats > div,.mark span,.email{font-weight:400}
+p,li,dd,.lead,h1,h2,h3,.brand,.mark b{-webkit-text-stroke:.4px currentColor}

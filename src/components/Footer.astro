@@ -1,4 +1,14 @@
 ---
 import { me } from '../data/cv';
+const gmail = `https://mail.google.com/mail/?view=cm&to=${me.email}&su=${encodeURIComponent('Hello Pranav')}`;
 ---
-<footer class="wrap foot">© {new Date().getFullYear()} {me.name} · {me.location}</footer>
+<footer class="wrap foot" id="contact">
+  <h2 style="margin-top:0;border:0;padding:0">Contact</h2>
+  <p class="email">{me.email}</p>
+  <div class="btns">
+    <a class="btn p" href={gmail} target="_blank" rel="noopener">Write in Gmail</a>
+    <a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a>
+  </div>
+  <div class="btns">{me.links.map(l => <a class="btn" href={l.href} target="_blank" rel="noopener">{l.label} <span class="meta">{l.href.split('/').pop()}</span> ↗</a>)}</div>
+  <p>© {new Date().getFullYear()} {me.name} · {me.location}</p>
+</footer>

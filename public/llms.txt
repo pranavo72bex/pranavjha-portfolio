@@ -7,7 +7,6 @@
 - [About](https://pranavjha.com.np/about): experience, skills and education
 - [Projects](https://pranavjha.com.np/projects): production apps, an AI data-analysis agent and open-source contributions
 - [Writing](https://pranavjha.com.np/writing): articles on Flutter, Linux and LLM engineering
-- [Contact](https://pranavjha.com.np/contact): email and CV
 
 ## Elsewhere
 - [GitHub](https://github.com/pranavo72bex)

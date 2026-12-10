@@ -33,3 +33,4 @@ main > .tags{margin-top:14px}
 .foot{padding-inline:0;max-width:904px;width:calc(100% - 56px)}
 :root{--serif:Georgia,"Times New Roman","Kohinoor Devanagari","Devanagari Sangam MN","Nirmala UI","Noto Serif Devanagari",serif;--sans:var(--serif);--hand:var(--serif)}
 body{--fg:#14100c;font-size:1.12rem;line-height:1.6;font-variant-ligatures:common-ligatures;text-rendering:optimizeLegibility}
+.cards .card:last-child{border-bottom:0;border-image:none}

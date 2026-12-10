@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getPosts } from '../data/medium';
-import { me } from '../data/cv';
 const posts = await getPosts();
 ---
 <Base title="Writing" description="Articles by Pranav Jha on Flutter, Linux and LLM engineering.">
@@ -10,5 +9,4 @@ const posts = await getPosts();
   <div class="cards">{posts.map(p => <div class="card">
     <h3><a href={p.link} target="_blank" rel="noopener">{p.title} ↗</a></h3><div class="meta">{p.date.toLocaleDateString('en', { dateStyle: 'long' })}</div>
     <div class="tags">{p.tags.map(t => <span>{t}</span>)}</div></div>)}</div>
-  <p><a href={me.links[2].href}>All articles on Medium</a></p>
 </Base>

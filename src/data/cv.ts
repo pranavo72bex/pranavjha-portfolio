@@ -5,9 +5,9 @@ export const me = {
   email: 'pranavj304@gmail.com',
   phone: '+977 9845663999',
   links: [
-    { label: 'GitHub', note: '@pranavo72bex · Open-source code and Flutter contributions', href: 'https://github.com/pranavo72bex' },
-    { label: 'LinkedIn', note: 'Pranav Jha · Experience and professional updates', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
-    { label: 'Medium', note: '@pranav072bex · Articles on Flutter and engineering', href: 'https://medium.com/@pranav072bex' },
+    { label: 'GitHub', href: 'https://github.com/pranavo72bex' },
+    { label: 'LinkedIn', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
+    { label: 'Medium', href: 'https://medium.com/@pranav072bex' },
   ],
   bio: 'Mobile engineer with 7+ years of experience solving product problems end to end. I fixed the native audio and video bugs in a live consultation app, made an enterprise AI agent measurable and regression-free across model upgrades, and shipped 6+ production apps across healthcare, video consultation, e-commerce and media. 11 merged pull requests to the Flutter framework and Canonical\'s Ubuntu Desktop Installer.',
 };
@@ -52,4 +52,9 @@ export const highlights = [
   '1st place, company-wide internal hackathon at wesionaryTEAM',
   '11 merged pull requests across the Flutter framework and Ubuntu Desktop Installer',
   '10+ technical articles on Flutter and software engineering',
+];
+export const featuredPosts = [
+  { title: 'Flutter Dio Cache', link: 'https://medium.com/wesionary-team/flutter-dio-cache-8fdc178acbcc' },
+  { title: 'Continuous Improvement in Flutter Apps with Firebase A/B Testing', link: 'https://medium.com/wesionary-team/continuous-improvement-in-flutter-apps-with-firebase-a-b-testing-29dadecbec94' },
+  { title: 'Why TOON Is Not Always the Right Choice for LLM Pipelines', link: 'https://medium.com/wesionary-team/why-toon-is-not-always-the-right-choice-for-llm-pipelines-945766b4905e' },
 ];

@@ -1,9 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { getPosts } from '../data/medium';
-import { me, stats, services, highlights, jobs } from '../data/cv';
-const posts = (await getPosts()).slice(0, 3);
+import { me, stats, services, highlights, jobs, featuredPosts } from '../data/cv';
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
 ---
 <Base title={me.name}>
@@ -12,7 +10,7 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
     <div>
       <h1>I solve product problems with mobile apps and AI systems.</h1>
       <p class="lead">{me.bio}</p>
-      <div class="btns"><a class="btn p" href="/projects">View projects</a><a class="btn" href="/contact">Get in touch</a></div>
+      <div class="btns"><a class="btn p" href="/projects">View projects</a><a class="btn" href="#contact">Get in touch</a></div>
     </div>
     <aside class="now" aria-label="Current role">
       <div class="meta">Currently</div>
@@ -33,9 +31,6 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
   <div class="cards">{services.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
   <h2>Selected work</h2>
   <div class="cards">{projects.map(p => <div class="card"><h3><a href={`/projects/${p.id}`}>{p.data.title}</a></h3><p>{p.data.summary}</p></div>)}</div>
-  {posts.length > 0 && <><h2>Writing</h2>
-  <div class="cards">{posts.map(p => <div class="card"><h3><a href={p.link} target="_blank" rel="noopener">{p.title} ↗</a></h3><div class="meta">{p.date.toLocaleDateString('en', { dateStyle: 'long' })}</div></div>)}</div>
-  <p><a href="/writing">All articles</a></p></>}
-  <div class="btns"><a class="btn p" href="/contact">Start a conversation</a><a class="btn" href="/Pranav_Jha_CV.pdf" download>Download CV</a></div>
-  <p class="meta">Share this site: <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpranavjha.com.np%2F" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fpranavjha.com.np%2F&text=Pranav%20Jha%2C%20mobile%20engineer" target="_blank" rel="noopener">X</a> · <a href="mailto:?subject=Pranav%20Jha&body=https%3A%2F%2Fpranavjha.com.np%2F">Email</a></p>
+  <h2>Writing</h2>
+  <div class="cards">{featuredPosts.map(p => <div class="card"><h3><a href={p.link} target="_blank" rel="noopener">{p.title} ↗</a></h3></div>)}</div>
 </Base>

@@ -5,9 +5,9 @@ export const me = {
   email: 'pranavj304@gmail.com',
   phone: '+977 9845663999',
   links: [
-    { label: 'GitHub', href: 'https://github.com/pranavo72bex' },
-    { label: 'LinkedIn', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
-    { label: 'Medium', href: 'https://medium.com/@pranav072bex' },
+    { label: 'GitHub', note: '@pranavo72bex · Open-source code and Flutter contributions', href: 'https://github.com/pranavo72bex' },
+    { label: 'LinkedIn', note: 'Pranav Jha · Experience and professional updates', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
+    { label: 'Medium', note: '@pranav072bex · Articles on Flutter and engineering', href: 'https://medium.com/@pranav072bex' },
   ],
   bio: 'Mobile engineer with 7+ years of experience solving product problems end to end. I fixed the native audio and video bugs in a live consultation app, made an enterprise AI agent measurable and regression-free across model upgrades, and shipped 6+ production apps across healthcare, video consultation, e-commerce and media. 11 merged pull requests to the Flutter framework and Canonical\'s Ubuntu Desktop Installer.',
 };

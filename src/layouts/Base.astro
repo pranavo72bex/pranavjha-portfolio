@@ -41,8 +41,7 @@ if (extraLd) ld.push(extraLd);
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ink" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3" result="g"/><feDisplacementMap in="SourceGraphic" in2="g" scale="1.6" result="d"/><feGaussianBlur in="d" stdDeviation=".35" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".03 .06" numOctaves="3" seed="8" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.45 1.2" result="a"/><feComposite in="b" in2="a" operator="in"/></filter></svg>
-  <Header />
+<Header />
   <main id="main" class="wrap"><slot /></main>
   <Footer />
 </body>

@@ -33,7 +33,7 @@ if (extraLd) ld.push(extraLd);
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content={type} /><meta property="og:url" content={new URL(path, Astro.site)} />
   <meta property="og:image" content={new URL("/social-preview.jpg", Astro.site)} /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="640" /><meta property="og:image:alt" content="Pranav Jha, mobile engineer" />
   <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content={new URL("/social-preview.jpg", Astro.site)} />
-  <style is:inline>html{background:#dec99b}</style><meta name="theme-color" content="#dcc698" /><meta property="og:image:type" content="image/jpeg" /><link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="preload" as="image" type="image/webp" href="/paper.webp" fetchpriority="high" /><style is:inline>html{background:#dec99b}</style><meta name="theme-color" content="#dcc698" /><meta property="og:image:type" content="image/jpeg" /><link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="icon" href="/icon.png" type="image/png" sizes="180x180" />
   {ga && <><script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>

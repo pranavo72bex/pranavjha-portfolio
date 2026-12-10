@@ -10,9 +10,7 @@ a,a:hover{text-decoration-color:var(--seal)}
 body{font-weight:400}
 .eyebrow,.meta,dt,.tags span,.btn,nav,.bar .wrap,.foot,.stats > div,.mark span,.prose code,.prose pre,.email{font-style:normal}
 .eyebrow,.meta,dt,.tags span,.btn,nav,.bar .wrap,.foot,.stats > div,.mark span,.email{font-weight:400}
-p,li,dd,.lead{-webkit-text-stroke:.3px currentColor}
 h1,h2,h3,.mark b{-webkit-text-stroke:.5px currentColor}
-.brand{-webkit-text-stroke:.3px currentColor}
 .mark b{margin-bottom:10px}
 h1{line-height:1.15;margin-bottom:24px}
 h3{line-height:1.3}

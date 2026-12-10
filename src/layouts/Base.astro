@@ -6,7 +6,7 @@ const path = Astro.url.pathname;
 const ga = import.meta.env.PUBLIC_GA_ID;
 const ld = [
   { '@context': 'https://schema.org', '@type': 'Person', '@id': new URL('/#person', Astro.site).href, name: me.name, alternateName: ['pranavjha', 'Pranav Jha Nepal'],
-    url: Astro.site.href, image: new URL('/social-preview.png', Astro.site).href, jobTitle: 'Mobile Engineer',
+    url: Astro.site.href, image: new URL('/social-preview.jpg', Astro.site).href, jobTitle: 'Mobile Engineer',
     worksFor: { '@type': 'Organization', name: 'wesionaryTEAM' }, address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
     knowsAbout: ['Flutter', 'Dart', 'Android', 'iOS', 'LLM engineering', 'AI agents'], sameAs: me.links.map(l => l.href.startsWith('http') ? l.href : `https://${l.href}`) },
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Pranav Jha', alternateName: 'pranavjha', url: Astro.site.href, inLanguage: 'en', author: { '@id': new URL('/#person', Astro.site).href } },
@@ -27,9 +27,9 @@ const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/w
   <meta name="description" content={description} />
   <link rel="canonical" href={new URL(path, Astro.site)} />
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content={type} /><meta property="og:url" content={new URL(path, Astro.site)} />
-  <meta property="og:image" content={new URL("/social-preview.png", Astro.site)} /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="640" /><meta property="og:image:alt" content="Pranav Jha, mobile engineer" />
-  <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content={new URL("/social-preview.png", Astro.site)} />
-  <meta name="theme-color" content="#dcc698" /><meta property="og:image:type" content="image/png" /><link rel="sitemap" href="/sitemap-index.xml" />
+  <meta property="og:image" content={new URL("/social-preview.jpg", Astro.site)} /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="640" /><meta property="og:image:alt" content="Pranav Jha, mobile engineer" />
+  <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content={new URL("/social-preview.jpg", Astro.site)} />
+  <meta name="theme-color" content="#dcc698" /><meta property="og:image:type" content="image/jpeg" /><link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="icon" href="/icon.png" type="image/png" sizes="180x180" />

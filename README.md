@@ -32,27 +32,27 @@ Every picture is the real site, built locally with analytics switched off.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home.png" alt="Home page with a hand-lettered signature, headline and current-role panel on cream lokta-style paper">
+      <img src="docs/screenshots/home.jpg" alt="Home page with a hand-lettered signature, headline and current-role panel on cream lokta-style paper">
       <br><sub><strong>Home</strong>: a bold wordmark, the pitch and two actions</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/projects.png" alt="Projects list with descriptive titles and stack tags">
+      <img src="docs/screenshots/projects.jpg" alt="Projects list with descriptive titles and stack tags">
       <br><sub><strong>Projects</strong>: six pieces of work, each with its stack</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/case-study.png" alt="A case study with context, approach, challenge and outcome">
+      <img src="docs/screenshots/case-study.jpg" alt="A case study with context, approach, challenge and outcome">
       <br><sub><strong>Case study</strong>: context, approach, challenge, outcome</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/about.png" alt="About page with highlights and experience">
+      <img src="docs/screenshots/about.jpg" alt="About page with highlights and experience">
       <br><sub><strong>About</strong>: highlights, experience, skills</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/writing.png" alt="Writing page listing Medium articles with links">
+      <img src="docs/screenshots/writing.jpg" alt="Writing page listing Medium articles with links">
       <br><sub><strong>Writing</strong>: titles and topics, each linking to Medium</sub>
     </td>
   </tr>

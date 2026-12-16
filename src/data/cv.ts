@@ -1,19 +1,19 @@
 export const me = {
   name: 'Pranav Jha',
-  role: 'Mobile Engineer · Flutter, Android, iOS & AI Systems',
+  role: 'Software Engineer · AI Systems, Web & Mobile',
   location: 'Kathmandu, Nepal',
-  email: 'pranavj304@gmail.com',
+  email: 'pranavjha3999@gmail.com',
   phone: '+977 9845663999',
   links: [
     { label: 'GitHub', href: 'https://github.com/pranavo72bex' },
     { label: 'LinkedIn', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
     { label: 'Medium', href: 'https://medium.com/@pranav072bex' },
   ],
-  bio: 'Mobile engineer with 7+ years of experience solving product problems end to end. I fixed the native audio and video bugs in a live consultation app, made an enterprise AI agent measurable and regression-free across model upgrades, and shipped 6+ production apps across healthcare, video consultation, e-commerce and media. 11 merged pull requests to the Flutter framework and Canonical\'s Ubuntu Desktop Installer.',
+  bio: 'Software engineer with 7+ years of experience solving product problems end to end, from AI systems to web, mobile and desktop software. I fixed the native audio and video bugs in a live consultation app, made an enterprise AI agent measurable and regression-free across model upgrades, and shipped 6+ production products across healthcare, video consultation, e-commerce and media. 11 merged pull requests to open-source projects, including Canonical\'s Ubuntu Desktop Installer and the Flutter framework.',
 };
 export const stats = [
-  ['7+', 'years shipping mobile apps'],
-  ['6+', 'production apps released'],
+  ['7+', 'years building software'],
+  ['6+', 'production products shipped'],
   ['11', 'merged open-source PRs'],
   ['43', 'public repositories'],
 ];
@@ -41,20 +41,20 @@ export const oss = [
   '2 merged pull requests in the Flutter framework (Material TimePicker fixes).',
   '9 pull requests in Canonical\'s Ubuntu Desktop Installer, including the flutter_lints 2.0 migration.',
   'Accepted fixes to flutter_dotenv, readmore and VideoCompress. Maintainer of 43 public GitHub repositories.',
-  '10+ technical articles on Flutter and software engineering on Medium.',
+  '10+ technical articles on software engineering, Linux and AI on Medium.',
 ];
 export const services = [
-  ['Apps that ship and hold up', 'I take a product from requirements to App Store and Google Play release, and keep it stable with tests and CI/CD.'],
+  ['Software that ships and holds up', 'I take a product from requirements to release, on the web, app stores or desktop, and keep it stable with tests and CI/CD.'],
   ['Making AI answers reliable', 'I measure LLM accuracy with automated evaluation, then tune prompts and models until results are consistent.'],
-  ['Fixing hard bugs', 'Native, real-time and platform issues other people get stuck on, down to the plugin source when needed.'],
+  ['Fixing hard bugs', 'Real-time, platform and integration issues other people get stuck on, down to the library source when needed.'],
 ];
 export const highlights = [
   '1st place, company-wide internal hackathon at wesionaryTEAM',
-  '11 merged pull requests across the Flutter framework and Ubuntu Desktop Installer',
-  '10+ technical articles on Flutter and software engineering',
+  '11 merged open-source pull requests, including Ubuntu Desktop Installer and the Flutter framework',
+  '10+ technical articles on software engineering, Linux and AI',
 ];
 export const featuredPosts = [
-  { title: 'Flutter Dio Cache', link: 'https://medium.com/wesionary-team/flutter-dio-cache-8fdc178acbcc' },
+  { title: 'Flutter Dio Cache', link: 'https://medium.com/wesionary-team/flutter-dio-cache-8fdc178acbcc', image: '/thumbs/flutter-dio-cache.svg' },
   { title: 'Continuous Improvement in Flutter Apps with Firebase A/B Testing', link: 'https://medium.com/wesionary-team/continuous-improvement-in-flutter-apps-with-firebase-a-b-testing-29dadecbec94' },
   { title: 'Why TOON Is Not Always the Right Choice for LLM Pipelines', link: 'https://medium.com/wesionary-team/why-toon-is-not-always-the-right-choice-for-llm-pipelines-945766b4905e' },
 ];

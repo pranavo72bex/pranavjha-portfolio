@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Pranav Jha · CV</title>
+<!-- CV source. Render: Chrome headless --no-pdf-header-footer --print-to-pdf=public/Pranav_Jha_CV.pdf scripts/cv.html, then copy to docs/ -->
+<style>
+@page{size:letter;margin:.5in .55in}
+*{box-sizing:border-box}
+body{margin:0;font:10.2pt/1.32 Georgia,serif;color:#1d1d1d}
+a{color:#1e3a5f;text-decoration:none}
+h1{margin:0;font-size:27pt;line-height:1.05;color:#1e2b45}
+.role,.proj,h2{letter-spacing:.12em;text-transform:uppercase}
+.role{margin:4px 0 2px;color:#555;font-size:9pt}
+.contact{color:#444;font-size:9pt}
+.contact a{color:#1e3a5f}
+p{margin:6px 0}
+h2{margin:11px 0 3px;padding-bottom:2px;border-bottom:1px solid #1e2b45;color:#1e2b45;font-size:10.5pt;font-weight:700;letter-spacing:.16em}
+.job{margin-top:6px}
+.job b{font-size:11pt}
+.when{margin-inline-start:14px;color:#555}
+.sum{margin:1px 0 3px;font-style:italic;color:#555}
+.proj{margin-top:6px;color:#555;font-size:8.6pt}
+ul{margin:3px 0 0;padding-inline-start:28px}
+li{margin:1px 0}
+.sk{display:grid;grid-template-columns:120px 1fr;gap:2px 10px}
+.sk dt{color:#555}.sk dd{margin:0}
+.job,li{break-inside:avoid}
+h2,.proj,.job{break-after:avoid}
+</style>
+<h1>Pranav Jha</h1>
+<div class="role">Software Engineer · AI Systems, Web &amp; Mobile</div>
+<div class="contact">Kathmandu, Nepal · +977 9845663999 · <a href="mailto:pranavjha3999@gmail.com">pranavjha3999@gmail.com</a> · <a href="https://github.com/pranavo72bex">github.com/pranavo72bex</a> · <a href="https://linkedin.com/in/pranav-jha-0a25011b6">linkedin.com/in/pranav-jha-0a25011b6</a> · <a href="https://medium.com/@pranav072bex">medium.com/@pranav072bex</a> · <a href="https://pranavjha.com.np">pranavjha.com.np</a></div>
+<p>Software Engineer with 7+ years of experience designing, building and releasing production software end to end, from AI systems to web, mobile and desktop products. Owns the LLM integration and evaluation stack of EasySheet, an AI data-analysis agent used by Japanese enterprise customers. Delivered 6+ production products across healthcare, video consultation, e-commerce and media. Skilled in Python, TypeScript, Dart, Kotlin, LLM integration and evaluation, REST APIs, CI/CD and automated testing. Open-source contributor with 11 merged pull requests, including Canonical's Ubuntu Desktop Installer and the Flutter framework.</p>
+
+<h2>Professional Experience</h2>
+<div class="job"><b>Software Engineer,</b> wesionaryTEAM <span class="when">Jan 2022 – present</span></div>
+<div class="sum">Progressed from product feature work to owning core AI systems on the company's flagship data-analysis product.</div>
+<div class="proj">EasySheet — AI-powered data-analysis agent · 2025 – present</div>
+<ul>
+<li>Led the agent's LLM integration layer, migrating across multiple OpenAI GPT model generations with zero regressions and reducing non-deterministic agent behavior through prompt design and systematic failure analysis.</li>
+<li>Designed and engineered an automated evaluation framework combining LLM-based semantic scoring with DA-Code benchmark tasks, replacing manual spot-checks with repeatable, objective accuracy measurement.</li>
+<li>Developed new statistical functions, improved chart-text extraction and created interactive Chart.js visualizations from raw CSV data, expanding the agent's analytical capabilities.</li>
+<li>Implemented Japanese date localization and numeric-precision handling in 100% of export formats, meeting enterprise customers' correctness requirements.</li>
+<li>Reviewed teammates' pull requests to enforce code quality standards; won 1st place in the company-wide internal hackathon.</li>
+</ul>
+<div class="proj">RWD Health Journey — health-tracking app · 2024 – 2025</div>
+<ul>
+<li>Developed a cross-platform health-tracking application, implementing scheduled reminders with exact-alarm permissions, timezone-safe notifications, app badges, in-app media playback, deep linking and Firebase Authentication.</li>
+<li>Contributed upstream fixes while building: authored a Flutter framework proposal on Japanese text-ellipsis behavior and filed bug reports for video_player and FlutterFire.</li>
+</ul>
+<div class="proj">Saudan — video consultation platform · 2022 – 2024</div>
+<ul>
+<li>Architected and delivered a remote consultation application end-to-end in Dart with Riverpod state management, REST API integration and unit, widget and golden tests; launched on both App Store and Google Play.</li>
+<li>Owned the WebRTC streaming layer powered by Twilio Programmable Video, fixing native platform code in the plugin fork for Bluetooth audio routing, audio-manager behavior and renderer lifecycle bugs on disconnect.</li>
+<li>Collaborated with Japanese product stakeholders in a distributed Agile team and maintained CI/CD pipelines for continuous releases.</li>
+</ul>
+<div class="job"><b>Flutter Developer,</b> Manuels AV &amp; Broadcast, Australia <span class="when">Jan – Jul 2021</span></div>
+<ul>
+<li>Shipped 3 Android apps (radio streaming, barcode scanning, productivity) from design to Google Play release.</li>
+<li>Crafted responsive UIs and integrated device features including camera-based barcode scanning and background audio streaming.</li>
+</ul>
+<div class="job"><b>Software Developer,</b> Freelance <span class="when">2020 – 2022</span></div>
+<ul>
+<li>Delivered software for government, agriculture, e-commerce and social-commerce clients as a solo developer, owning requirements, design, development and release.</li>
+<li>Launched Postaam, a shopping and short-video social-commerce platform, handling the full product lifecycle.</li>
+</ul>
+
+<h2>Open Source Contributions</h2>
+<ul>
+<li>Landed 9 pull requests in Canonical's Ubuntu Desktop Installer, including the flutter_lints 2.0 migration across its packages.</li>
+<li>Merged 2 pull requests into the Flutter framework (Material TimePicker fixes).</li>
+<li>Contributed accepted fixes to flutter_dotenv, readmore and VideoCompress; maintain 43 public GitHub repositories, including Easy-Download-Manager, a cross-platform download manager written in Rust.</li>
+<li>Published 10+ technical articles on software engineering, Linux and AI on Medium.</li>
+</ul>
+
+<h2>Skills</h2>
+<dl class="sk">
+<dt>Languages</dt><dd>Python, TypeScript, JavaScript, Dart, Kotlin, Go, Rust, C/C++</dd>
+<dt>AI &amp; LLM systems</dt><dd>LLM application architecture, OpenAI API, evaluation frameworks &amp; semantic scoring, benchmark integration (DA-Code), prompt engineering, AI-assisted development</dd>
+<dt>Practices</dt><dd>Clean architecture, SOLID, MVVM, Git, code review, unit / widget / golden testing, CI/CD, Agile / Scrum, app store release, i18n &amp; L10n, application security, secure authentication, remote collaboration</dd>
+<dt>Frameworks</dt><dd>Next.js, NestJS, Node.js, REST APIs, Flutter (Android, iOS), Android SDK, WebRTC (Twilio Video), Riverpod, Bloc, Chart.js, pandas</dd>
+<dt>Infrastructure</dt><dd>PostgreSQL, MySQL, MongoDB, Firebase, Docker, GitHub Actions, Jira, Linux</dd>
+</dl>
+
+<h2>Education</h2>
+<p>BE, Electronics &amp; Communication Engineering — Institute of Engineering, Dharan (2015 – 2019) · English, Nepali, Hindi</p>
+</html>

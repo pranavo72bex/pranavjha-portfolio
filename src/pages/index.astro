@@ -2,13 +2,19 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { me, stats, services, highlights, jobs, featuredPosts } from '../data/cv';
+import { getPosts } from '../data/medium';
+const postId = (u: string) => u.split('?')[0].split('-').pop();
+const thumbs = new Map((await getPosts()).map(p => [postId(p.link), p.image]));
+const icons = ['<svg viewBox="0 0 72 72"><rect x="22" y="6" width="28" height="60" rx="5"/><path d="M32 58h8M30 16h12"/></svg>',
+  '<svg viewBox="0 0 72 72"><path d="M10 14h44a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H30l-12 10V48h-8a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z"/><circle cx="22" cy="31" r="3"/><circle cx="32" cy="31" r="3"/><circle cx="42" cy="31" r="3"/></svg>',
+  '<svg viewBox="0 0 72 72"><path d="M50 8l14 14-38 38H12V46z"/><path d="M42 16l14 14M12 60l14-14"/></svg>'];
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order).slice(0, 3);
 ---
 <Base title={me.name}>
-  <div class="mark" aria-hidden="true"><b>Pranav Jha</b><span>Mobile engineer · Flutter &amp; AI · {me.location}</span></div>
+  <div class="mark" aria-hidden="true"><b>Pranav Jha</b><svg class="arrow" viewBox="0 0 170 110" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8 10c40 6 70 30 52 52-14 17-34-6-14-16 30-14 70 6 104 44"/><path d="M134 76l16 14-21 4"/></svg><span>Software engineer · AI &amp; product · {me.location}</span></div>
   <div class="hero">
     <div>
-      <h1>I solve product problems with mobile apps and AI systems.</h1>
+      <h1>I solve product problems with software and AI systems.</h1>
       <p class="lead">{me.bio}</p>
       <div class="btns"><a class="btn p" href="/projects">View projects</a><a class="btn" href="#contact">Get in touch</a></div>
     </div>
@@ -17,7 +23,7 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
       <h3>{jobs[0].title}</h3>
       <p>{jobs[0].org} · {jobs[0].when}</p>
       <div class="meta">Availability</div>
-      <p>Open to Flutter, mobile and AI engineering roles.</p>
+      <p>Open to software engineering and AI roles.</p>
       <a class="meta" href="/Pranav_Jha_CV.pdf" download>Download CV ↓</a>
     </aside>
   </div>
@@ -28,9 +34,9 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
   {jobs.slice(0, 2).map(j => <div class="job"><h3>{j.title} · {j.org}</h3><div class="meta">{j.when}</div><ul>{j.points.map(p => <li>{p}</li>)}</ul></div>)}
   <p><a href="/about">Full experience</a></p>
   <h2>Problems I solve</h2>
-  <div class="cards">{services.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
+  <div class="services">{services.map(([t, d], i) => <div class="service"><Fragment set:html={icons[i % icons.length]} /><div><h3>{t}</h3><p>{d}</p></div></div>)}</div>
   <h2>Selected work</h2>
   <div class="cards">{projects.map(p => <div class="card"><h3><a href={`/projects/${p.id}`}>{p.data.title}</a></h3><p>{p.data.summary}</p></div>)}</div>
   <h2>Writing</h2>
-  <div class="cards">{featuredPosts.map(p => <div class="card"><h3><a href={p.link} target="_blank" rel="noopener">{p.title} ↗</a></h3></div>)}</div>
+  <div class="cards">{featuredPosts.map(p => ({ ...p, image: p.image ?? thumbs.get(postId(p.link)) })).map(p => <div class="card">{p.image && <img class="thumb" src={p.image} alt="" loading="lazy" />}<h3><a href={p.link} target="_blank" rel="noopener">{p.title} ↗</a></h3></div>)}</div>
 </Base>

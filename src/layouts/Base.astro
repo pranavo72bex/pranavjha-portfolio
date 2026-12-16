@@ -6,14 +6,15 @@ import '../styles/base.css';
 import '../styles/components.css';
 import '../styles/editorial.css';
 import '../styles/ink.css';
-const { type = 'website', title, extraLd, description ='Mobile engineer who solves product problems with Flutter apps and AI systems. 7+ years, 6+ production apps, based in Kathmandu.' } = Astro.props;
+import '../styles/zine.css';
+const { type = 'website', title, extraLd, description ='Software engineer who solves product problems with software and AI systems. 7+ years, 6+ production products, based in Kathmandu.' } = Astro.props;
 const path = Astro.url.pathname;
 const ga = import.meta.env.PUBLIC_GA_ID;
 const ld = [
   { '@context': 'https://schema.org', '@type': 'Person', '@id': new URL('/#person', Astro.site).href, name: me.name, alternateName: ['pranavjha', 'Pranav Jha Nepal'],
-    url: Astro.site.href, image: new URL('/social-preview.jpg', Astro.site).href, jobTitle: 'Mobile Engineer',
+    url: Astro.site.href, image: new URL('/social-preview.jpg', Astro.site).href, jobTitle: 'Software Engineer',
     worksFor: { '@type': 'Organization', name: 'wesionaryTEAM' }, address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
-    knowsAbout: ['Flutter', 'Dart', 'Android', 'iOS', 'LLM engineering', 'AI agents'], sameAs: me.links.map(l => l.href.startsWith('http') ? l.href : `https://${l.href}`) },
+    knowsAbout: ['Software engineering', 'LLM engineering', 'AI agents', 'TypeScript', 'Python', 'Flutter'], sameAs: me.links.map(l => l.href.startsWith('http') ? l.href : `https://${l.href}`) },
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Pranav Jha', alternateName: 'pranavjha', url: Astro.site.href, inLanguage: 'en', author: { '@id': new URL('/#person', Astro.site).href } },
 ];
 const segs = path.split('/').filter(Boolean);
@@ -24,19 +25,19 @@ if (extraLd) ld.push(extraLd);
 <html lang="en">
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title === me.name ? `${me.name} (pranavjha) · Mobile Engineer, Flutter & AI` : `${title} · ${me.name}`}</title>
+  <title>{title === me.name ? `${me.name} (pranavjha) · Software Engineer, AI & Product` : `${title} · ${me.name}`}</title>
   <meta name="author" content={me.name} /><meta name="robots" content="index, follow, max-image-preview:large" /><meta property="og:site_name" content="Pranav Jha" /><meta property="og:locale" content="en_US" />
   <meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} />
   <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, "\\u003c")} />
   <meta name="description" content={description} />
   <link rel="canonical" href={new URL(path, Astro.site)} />
   <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:type" content={type} /><meta property="og:url" content={new URL(path, Astro.site)} />
-  <meta property="og:image" content={new URL("/social-preview.jpg", Astro.site)} /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="640" /><meta property="og:image:alt" content="Pranav Jha, mobile engineer" />
+  <meta property="og:image" content={new URL("/social-preview.jpg", Astro.site)} /><meta property="og:image:width" content="1280" /><meta property="og:image:height" content="640" /><meta property="og:image:alt" content="Pranav Jha, software engineer" />
   <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content={new URL("/social-preview.jpg", Astro.site)} />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" /></noscript>
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" /></noscript>
   <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@700&text=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%B5%E0%A4%9D%E0%A4%BE%E0%A5%A6%E0%A5%A7%E0%A5%A8%E0%A5%A9%E0%A5%AA%E0%A5%AB%E0%A5%AC%E0%A5%AD%E0%A5%AE%E0%A5%AF%E0%A5%A5&display=swap" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@700&text=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%B5%E0%A4%9D%E0%A4%BE%E0%A5%A6%E0%A5%A7%E0%A5%A8%E0%A5%A9%E0%A5%AA%E0%A5%AB%E0%A5%AC%E0%A5%AD%E0%A5%AE%E0%A5%AF%E0%A5%A5&display=swap" /></noscript>
-  <style is:inline>html{background:#e6d3a4}</style><meta name="theme-color" content="#e6d3a4" /><meta property="og:image:type" content="image/jpeg" /><link rel="sitemap" href="/sitemap-index.xml" />
+  <style is:inline>html{background:#e9e7de}</style><meta name="theme-color" content="#e9e7de" /><meta property="og:image:type" content="image/jpeg" /><link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="icon" href="/favicon.ico" sizes="48x48" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" /><link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
   {ga && <><script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>

@@ -3,10 +3,10 @@ import Base from '../layouts/Base.astro';
 import { getPosts } from '../data/medium';
 const posts = await getPosts();
 ---
-<Base title="Writing" description="Articles by Pranav Jha on Flutter, Linux and LLM engineering.">
+<Base title="Writing" description="Articles by Pranav Jha on software engineering, Linux and LLMs.">
   <h1>Writing</h1>
-  <p class="lead">Articles on Flutter, Linux and LLM engineering. Each one opens on Medium.</p>
-  <div class="cards">{posts.map(p => <div class="card">
+  <p class="lead">Articles on software engineering, Linux and LLMs. Each one opens on Medium.</p>
+  <div class="cards">{posts.map(p => <div class="card">{p.image && <img class="thumb" src={p.image} alt="" loading="lazy" />}
     <h3><a href={p.link} target="_blank" rel="noopener">{p.title} ↗</a></h3><div class="meta">{p.date.toLocaleDateString('en', { dateStyle: 'long' })}</div>
     <div class="tags">{p.tags.map(t => <span>{t}</span>)}</div></div>)}</div>
 </Base>

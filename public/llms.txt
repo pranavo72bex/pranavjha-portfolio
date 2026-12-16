@@ -1,12 +1,12 @@
 # Pranav Jha
 
-> Mobile engineer in Kathmandu, Nepal, with 7+ years of experience building Flutter and Android apps and AI systems. Open to mobile, Flutter and AI engineering work.
+> Software engineer in Kathmandu, Nepal, with 7+ years of experience building AI systems and web, mobile and desktop software. Open to software engineering and AI work.
 
 ## Site
 - [Home](https://pranavjha.com.np/): overview and selected work
 - [About](https://pranavjha.com.np/about): experience, skills and education
 - [Projects](https://pranavjha.com.np/projects): production apps, an AI data-analysis agent and open-source contributions
-- [Writing](https://pranavjha.com.np/writing): articles on Flutter, Linux and LLM engineering
+- [Writing](https://pranavjha.com.np/writing): articles on software engineering, Linux and LLMs
 
 ## Elsewhere
 - [GitHub](https://github.com/pranavo72bex)

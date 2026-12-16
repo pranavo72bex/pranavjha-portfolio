@@ -1,6 +1,6 @@
 <h1 align="center">pranavjha.com.np</h1>
 
-<p align="center"><strong>The personal portfolio of Pranav Jha, a mobile engineer building Flutter apps and AI systems.</strong></p>
+<p align="center"><strong>The personal portfolio of Pranav Jha, a software engineer building products and AI systems.</strong></p>
 
 <p align="center">
   <img alt="Built with Astro" src="https://img.shields.io/badge/Astro-static%20site-BC52EE?style=for-the-badge&amp;logo=astro&amp;logoColor=white">
@@ -20,10 +20,10 @@ few Markdown files, so updating it never means touching the layout.
 
 ## Why this site
 
-- **Fast.** Plain HTML and CSS, built ahead of time, with the stylesheet inlined. No client-side framework. Text is set in Crimson Pro (Google Fonts, `display=swap`, Georgia as fallback), and the Devanagari signature loads a font subset of a few glyphs.
+- **Fast.** Plain HTML and CSS, built ahead of time, with the stylesheet inlined. No client-side framework. Headings and labels are set in IBM Plex Mono and body text in DM Sans (Google Fonts, `display=swap`, system fallbacks); the Devanagari signature loads a font subset of a few glyphs.
 - **Easy to update.** Edit one file for the CV, add one Markdown file per project.
 - **Stays fresh.** Articles come from Medium and open-source repos from GitHub, refreshed on every build.
-- **Looks after itself.** One light theme styled as ink on Nepali lokta paper (paper fibres and grain are small tiled inline SVG backgrounds with no image request, no fixed or full-screen filter layers, and ink blending confined to an isolated `main`, so scrolling stays smooth), and the layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
+- **Looks after itself.** One light theme in a minimal zine style: flat grey-beige paper (`#e9e7de`), navy ink (`#1f1b2e`), section titles as tilted boxed labels, the name as a boxed sticker with a smiley and a hand-drawn arrow, `✱` bullets and line icons. No photos, no background textures, and greyscale article thumbnails. The layout holds down to a phone. Spacing and alignment use logical properties, so it mirrors correctly for right-to-left text.
 
 ## Screenshots
 
@@ -32,28 +32,28 @@ Every picture is the real site, built locally with analytics switched off.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home.jpg?v=16" alt="Home page with a Devanagari signature, headline and current-role panel on cream lokta-style paper">
-      <br><sub><strong>Home</strong>: a bold wordmark, the pitch and the current role</sub>
+      <img src="docs/screenshots/home.jpg?v=18" alt="Home page with the name in a tilted boxed label, monospace headline and current-role panel on flat grey-beige paper">
+      <br><sub><strong>Home</strong>: a boxed name label, the pitch and the current role</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/projects-list.jpg?v=16" alt="Projects list with descriptive titles and stack tags">
+      <img src="docs/screenshots/projects-list.jpg?v=18" alt="Projects list with monospace titles and outlined stack tags">
       <br><sub><strong>Projects</strong>: six pieces of work, each with its stack</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/case-study.jpg?v=16" alt="A case study with context, approach, challenge and outcome">
+      <img src="docs/screenshots/case-study.jpg?v=18" alt="A case study with context, approach, challenge and outcome">
       <br><sub><strong>Case study</strong>: context, approach, challenge, outcome</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/about.jpg?v=16" alt="About page with highlights and experience">
+      <img src="docs/screenshots/about.jpg?v=18" alt="About page with tilted section labels, highlights and experience">
       <br><sub><strong>About</strong>: highlights, experience, skills</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/writing.jpg?v=16" alt="Writing page listing Medium articles with links">
-      <br><sub><strong>Writing</strong>: titles and topics, each linking to Medium</sub>
+      <img src="docs/screenshots/writing.jpg?v=18" alt="Writing page listing Medium articles with greyscale thumbnails">
+      <br><sub><strong>Writing</strong>: thumbnails, titles and topics, each linking to Medium</sub>
     </td>
   </tr>
 </table>
@@ -62,10 +62,10 @@ Every picture is the real site, built locally with analytics switched off.
 
 | Page | What it shows |
 | --- | --- |
-| **Home** | Introduction, key numbers, services, selected work, three pinned Medium articles, and a link to the footer contact. |
+| **Home** | Introduction, key numbers, services as a two-column grid with line icons, selected work, three pinned Medium articles with thumbnails, and a link to the footer contact. |
 | **About** | Highlights, experience, open source, skills and education. |
 | **Projects** | Six case studies with context, approach, challenge and outcome, plus open-source repos from GitHub. |
-| **Writing** | Article titles, dates and topics from Medium. Each one links to the original. |
+| **Writing** | Article thumbnails, titles, dates and topics from Medium. Each one links to the original. |
 
 **Footer (every page):** email, Write in Gmail, Download CV, and GitHub, LinkedIn and Medium buttons. There is no separate contact page.
 
@@ -75,9 +75,10 @@ Built in: SEO basics (titles, descriptions, canonical links, Open Graph tags, `P
 
 | To change | Edit |
 | --- | --- |
-| Bio, experience, skills, services, links, pinned home articles | `src/data/cv.ts` |
+| Bio, experience, skills, services, links, pinned home articles (an optional `image` overrides the feed thumbnail) | `src/data/cv.ts` |
+| Service icons on Home | the `icons` list in `src/pages/index.astro` |
 | Add or edit a project | a `.md` file in `src/content/projects/` |
-| Writing page articles | nothing, fetched from the Medium feed at build time |
+| Writing page articles and thumbnails | nothing, fetched from the Medium feed at build time (thumbnail = first image in the post) |
 | GitHub repos | nothing, fetched from the GitHub API at build time |
 
 ```mermaid
@@ -141,9 +142,10 @@ Only your own repos (not forks) with a description and more than 10 stars are sh
 | [`src/content/projects`](src/content/projects) | One Markdown case study per project |
 | [`src/data`](src/data) | CV data, plus the Medium and GitHub fetchers |
 | [`src/components`](src/components) | Header and Footer |
-| [`src/styles`](src/styles) | Plain CSS, imported in order: `base`, `components`, `editorial`, `ink` |
-| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt`, the downloadable CV (`Pranav_Jha_CV.pdf`), the red ink divider SVGs and the social preview |
-| [`docs/screenshots`](docs/screenshots) | The pictures used in this README |
+| [`src/styles`](src/styles) | Plain CSS, imported in order: `base`, `components`, `editorial`, `ink`, `zine`. `zine.css` is the current design and loads last; it overrides colours, fonts, borders and headings from the earlier files. Change the look there. |
+| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt`, the downloadable CV (`Pranav_Jha_CV.pdf`), local article thumbnails (`thumbs/`), icons and the social preview |
+| [`docs/screenshots`](docs/screenshots) | The pictures used in this README (1280×900, real site) |
+| [`scripts`](scripts) | `og.html` renders the 1280×640 social preview and `icon.html` the app icon, both with headless Chrome |
 
 A project file needs this frontmatter:
 

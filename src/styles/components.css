@@ -55,5 +55,5 @@ a.meta + h1{margin-top:12px}
 main > p:last-child{margin-top:24px}
 .skip{position:absolute;inset-inline-start:8px;inset-block-start:-100px;background:var(--fg);color:var(--paper);padding:8px 16px;z-index:1}.skip:focus{inset-block-start:8px}
 .card:has(.thumb){padding-inline-start:152px;min-height:132px}
-.thumb{grid-column:auto;grid-row:auto;position:absolute;inset-inline-start:0;top:22px;width:132px;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--line);filter:grayscale(1) contrast(.95)}
+.thumb{grid-column:auto;grid-row:auto;position:absolute;inset-inline-start:0;top:22px;width:132px;height:auto;border:1px solid var(--line);filter:grayscale(1) contrast(.95)}
 @media(max-width:560px){.card:has(.thumb){padding-inline-start:104px;min-height:96px}.thumb{width:88px}}

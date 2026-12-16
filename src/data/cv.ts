@@ -9,7 +9,7 @@ export const me = {
     { label: 'LinkedIn', href: 'https://linkedin.com/in/pranav-jha-0a25011b6' },
     { label: 'Medium', href: 'https://medium.com/@pranav072bex' },
   ],
-  bio: 'Software engineer with 7+ years of experience solving product problems end to end, from AI systems to web, mobile and desktop software. I fixed the native audio and video bugs in a live consultation app, made an enterprise AI agent measurable and regression-free across model upgrades, and shipped 6+ production products across healthcare, video consultation, e-commerce and media. 11 merged pull requests to open-source projects, including Canonical\'s Ubuntu Desktop Installer and the Flutter framework.',
+  bio: 'Software engineer with 7+ years of experience delivering production software and AI systems. I specialise in diagnosing difficult problems at their root and building solutions that hold up in production.',
 };
 export const stats = [
   ['7+', 'years building software'],
@@ -36,17 +36,41 @@ export const skills: Record<string, string> = {
   Practices: 'Clean architecture, SOLID, MVVM, Git, code review, unit / widget / golden testing, CI/CD, Agile / Scrum, App Store & Google Play release, i18n & L10n, mobile security, secure authentication, remote collaboration',
   Frameworks: 'Flutter (Android, iOS), Android SDK, REST APIs, WebRTC (Twilio Video), Next.js, NestJS, Node.js, Riverpod, Bloc, Chart.js, pandas',
   Infrastructure: 'PostgreSQL, MySQL, MongoDB, Firebase, Docker, GitHub Actions, Jira, Linux',
+  'Spoken languages': 'English, Nepali, Hindi',
 };
 export const oss = [
-  '2 merged pull requests in the Flutter framework (Material TimePicker fixes).',
-  '9 pull requests in Canonical\'s Ubuntu Desktop Installer, including the flutter_lints 2.0 migration.',
-  'Accepted fixes to flutter_dotenv, readmore and VideoCompress. Maintainer of 43 public GitHub repositories.',
-  '10+ technical articles on software engineering, Linux and AI on Medium.',
+  'Two merged fixes to the Flutter framework (Material TimePicker).',
+  'Nine pull requests to Canonical\'s Ubuntu Desktop Installer, including its flutter_lints 2.0 migration.',
+  'Accepted fixes to flutter_dotenv, readmore and VideoCompress; maintainer of 43 public repositories.',
+  'Author of 10+ technical articles on software engineering, Linux and AI.',
 ];
 export const services = [
-  ['Software that ships and holds up', 'I take a product from requirements to release, on the web, app stores or desktop, and keep it stable with tests and CI/CD.'],
-  ['Making AI answers reliable', 'I measure LLM accuracy with automated evaluation, then tune prompts and models until results are consistent.'],
-  ['Fixing hard bugs', 'Real-time, platform and integration issues other people get stuck on, down to the library source when needed.'],
+  ['Product engineering', 'End-to-end delivery across web, mobile and desktop, supported by automated testing and CI/CD.'],
+  ['AI systems', 'LLM features built on measurable quality: evaluation pipelines, prompt optimisation and controlled model upgrades.'],
+  ['Technical problem solving', 'Diagnosis of real-time, native and integration defects, down to third-party source code where required.'],
+];
+export const notes = [
+  ['Current role', 'Software Engineer at wesionaryTEAM (2022 – present), responsible for the LLM integration and evaluation layer of an enterprise data-analysis product.'],
+  ['Recognition', 'First place, company-wide hackathon. Author of 10+ technical articles on software engineering and AI.'],
+  ['Education', 'BE in Electronics and Communication Engineering, Institute of Engineering, Dharan (2015 – 2019).'],
+];
+export const fixes = [
+  { problem: 'Audio failures in live video consultations',
+    note: 'Patients lost audio mid-call over Bluetooth, and the application code showed no cause.',
+    fix: 'Traced the defect into the native video plugin and corrected audio routing and renderer lifecycle in a maintained fork.',
+    result: 'Released on the App Store and Google Play' },
+  { problem: 'Inconsistent AI output across model upgrades',
+    note: 'Enterprise clients required exact figures; plausible answers were not acceptable.',
+    fix: 'Replaced manual spot-checks with an automated evaluation pipeline combining LLM-based semantic scoring and DA-Code benchmark tasks.',
+    result: 'No regressions across successive GPT generations' },
+  { problem: 'Unreliable large downloads on unstable networks',
+    note: 'A single dropped connection forced multi-gigabyte files to restart from zero.',
+    fix: 'Designed a cross-platform download engine that splits files across parallel connections and resumes precisely from the point of failure.',
+    result: 'Open source, 35 stars on GitHub', href: 'https://github.com/pranavo72bex/Easy-Download-Manager' },
+  { problem: 'Validating a token-saving format for LLMs',
+    note: 'A new serialisation format was being considered on reputation rather than evidence.',
+    fix: 'Built a measurement tool comparing token counts across JSON, TOON and Markdown on production-like payloads.',
+    result: 'Findings published on Medium', href: 'https://medium.com/wesionary-team/why-toon-is-not-always-the-right-choice-for-llm-pipelines-945766b4905e' },
 ];
 export const highlights = [
   '1st place, company-wide internal hackathon at wesionaryTEAM',

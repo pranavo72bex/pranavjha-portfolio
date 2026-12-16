@@ -32,27 +32,27 @@ Every picture is the real site, built locally with analytics switched off.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/home.jpg?v=18" alt="Home page with the name in a tilted boxed label, monospace headline and current-role panel on flat grey-beige paper">
-      <br><sub><strong>Home</strong>: a boxed name label, the pitch and the current role</sub>
+      <img src="docs/screenshots/home.jpg?v=19" alt="Home page with the name in a tilted boxed label, headline, summary and notes on role, recognition and education">
+      <br><sub><strong>Home</strong>: headline, summary, problems solved, expertise, experience and writing</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/projects-list.jpg?v=18" alt="Projects list with monospace titles and outlined stack tags">
+      <img src="docs/screenshots/projects-list.jpg?v=19" alt="Projects list with monospace titles and outlined stack tags">
       <br><sub><strong>Projects</strong>: six pieces of work, each with its stack</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/case-study.jpg?v=18" alt="A case study with context, approach, challenge and outcome">
+      <img src="docs/screenshots/case-study.jpg?v=19" alt="A case study with context, approach, challenge and outcome">
       <br><sub><strong>Case study</strong>: context, approach, challenge, outcome</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshots/about.jpg?v=18" alt="About page with tilted section labels, highlights and experience">
-      <br><sub><strong>About</strong>: highlights, experience, skills</sub>
+      <img src="docs/screenshots/about.jpg?v=19" alt="About page with a boxed title, summary notes and experience">
+      <br><sub><strong>About</strong>: notes, experience, expertise, community</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshots/writing.jpg?v=18" alt="Writing page listing Medium articles with greyscale thumbnails">
+      <img src="docs/screenshots/writing.jpg?v=19" alt="Writing page listing Medium articles with greyscale thumbnails">
       <br><sub><strong>Writing</strong>: thumbnails, titles and topics, each linking to Medium</sub>
     </td>
   </tr>
@@ -62,8 +62,8 @@ Every picture is the real site, built locally with analytics switched off.
 
 | Page | What it shows |
 | --- | --- |
-| **Home** | Introduction, key numbers, services as a two-column grid with line icons, selected work, three pinned Medium articles with thumbnails, and a link to the footer contact. |
-| **About** | Highlights, experience, open source, skills and education. |
+| **Home** | Headline and summary, notes on current role, recognition and education, four problems solved (challenge, approach, outcome), areas of expertise with line icons, experience, and three pinned Medium articles. |
+| **About** | Summary notes, experience, areas of expertise and community contributions. |
 | **Projects** | Six case studies with context, approach, challenge and outcome, plus open-source repos from GitHub. |
 | **Writing** | Article thumbnails, titles, dates and topics from Medium. Each one links to the original. |
 

@@ -143,7 +143,7 @@ Only your own repos (not forks) with a description and more than 10 stars are sh
 | [`src/data`](src/data) | CV data, plus the Medium and GitHub fetchers |
 | [`src/components`](src/components) | Header and Footer |
 | [`src/styles`](src/styles) | Plain CSS, imported in order: `base`, `components`, `editorial`, `ink`, `zine`. `zine.css` is the current design and loads last; it overrides colours, fonts, borders and headings from the earlier files. Change the look there. |
-| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt`, the downloadable CV (`Pranav_Jha_CV.pdf`), local article thumbnails (`thumbs/`), icons and the social preview |
+| [`public`](public) | `CNAME`, `robots.txt`, `llms.txt`, the downloadable CV (`Pranav_Jha_Software_Engineer_CV.pdf`), local article thumbnails (`thumbs/`), icons and the social preview |
 | [`docs/screenshots`](docs/screenshots) | The pictures used in this README (1280×900, real site) |
 | [`scripts`](scripts) | `og.html` renders the 1280×640 social preview and `icon.html` the app icon, both with headless Chrome |
 

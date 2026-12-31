@@ -11,30 +11,24 @@ export const me = {
   ],
   bio: 'Software engineer with 7+ years of experience delivering production software and AI systems. I specialise in diagnosing difficult problems at their root and building solutions that hold up in production.',
 };
-export const stats = [
-  ['7+', 'years building software'],
-  ['6+', 'production products shipped'],
-  ['11', 'merged open-source PRs'],
-  ['43', 'public repositories'],
-];
 export const jobs = [
   { title: 'Software Engineer', org: 'wesionaryTEAM', when: 'Jan 2022 – present',
-    points: ['Moved from mobile feature work to owning core AI systems on the company\'s flagship data-analysis product.',
+    points: ['Progressed from product feature work to owning core AI systems on the company\'s flagship data-analysis product.',
       'Led the LLM integration layer across multiple OpenAI GPT generations with zero regressions.',
       'Built an automated evaluation framework combining LLM-based semantic scoring with DA-Code benchmark tasks.',
       'Review teammates\' pull requests. Won 1st place in the company-wide hackathon.'] },
   { title: 'Flutter Developer', org: 'Manuels AV & Broadcast, Australia', when: 'Jan – Jul 2021',
     points: ['Shipped 3 Android apps (radio streaming, barcode scanning, productivity) from design to Google Play.',
       'Built responsive UIs with camera barcode scanning and background audio streaming.'] },
-  { title: 'Flutter Developer', org: 'Freelance', when: 'Late 2019 – 2022',
+  { title: 'Software Developer', org: 'Freelance', when: 'Late 2019 – 2022',
     points: ['Solo developer for government, agriculture, e-commerce and social-commerce clients, owning requirements through release.',
       'Launched a shopping and short-video social-commerce platform.'] },
 ];
 export const skills: Record<string, string> = {
-  Languages: 'Dart, Kotlin, Python, TypeScript, JavaScript, Go, C/C++',
+  Languages: 'Python, TypeScript, JavaScript, Dart, Kotlin, Go, Rust, C/C++',
   'AI & LLM systems': 'LLM application architecture, OpenAI API, evaluation frameworks & semantic scoring, benchmark integration (DA-Code), prompt engineering, AI-assisted development',
-  Practices: 'Clean architecture, SOLID, MVVM, Git, code review, unit / widget / golden testing, CI/CD, Agile / Scrum, App Store & Google Play release, i18n & L10n, mobile security, secure authentication, remote collaboration',
-  Frameworks: 'Flutter (Android, iOS), Android SDK, REST APIs, WebRTC (Twilio Video), Next.js, NestJS, Node.js, Riverpod, Bloc, Chart.js, pandas',
+  Practices: 'Clean architecture, SOLID, MVVM, Git, code review, unit / widget / golden testing, CI/CD, Agile / Scrum, app store release, i18n & L10n, application security, secure authentication, remote collaboration',
+  Frameworks: 'Next.js, NestJS, Node.js, REST APIs, Flutter (Android, iOS), Android SDK, WebRTC (Twilio Video), Riverpod, Bloc, Chart.js, pandas',
   Infrastructure: 'PostgreSQL, MySQL, MongoDB, Firebase, Docker, GitHub Actions, Jira, Linux',
   'Spoken languages': 'English, Nepali, Hindi',
 };
@@ -66,7 +60,7 @@ export const fixes = [
   { problem: 'Unreliable large downloads on unstable networks',
     note: 'A single dropped connection forced multi-gigabyte files to restart from zero.',
     fix: 'Designed a cross-platform download engine that splits files across parallel connections and resumes precisely from the point of failure.',
-    result: 'Open source, 35 stars on GitHub', href: 'https://github.com/pranavo72bex/Easy-Download-Manager' },
+    result: 'Open source, 40+ stars on GitHub', href: 'https://github.com/pranavo72bex/Easy-Download-Manager' },
   { problem: 'Validating a token-saving format for LLMs',
     note: 'A new serialisation format was being considered on reputation rather than evidence.',
     fix: 'Built a measurement tool comparing token counts across JSON, TOON and Markdown on production-like payloads.',

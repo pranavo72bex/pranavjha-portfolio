@@ -12,7 +12,7 @@ const icons = ['<svg viewBox="0 0 72 72"><rect x="22" y="6" width="28" height="6
   <div class="mark" aria-hidden="true"><b>Pranav Jha</b><svg class="arrow" viewBox="0 0 170 110" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8 10c40 6 70 30 52 52-14 17-34-6-14-16 30-14 70 6 104 44"/><path d="M134 76l16 14-21 4"/></svg><span>Software Engineer · AI Systems · {me.location}</span></div>
   <h1 class="pitch">Building reliable software<br />and AI systems.</h1>
   <p class="lead">Software engineer with 7+ years of experience delivering production software across healthcare, video consultation, e-commerce and enterprise AI. I specialise in diagnosing difficult problems at their root and building solutions that hold up in production.</p>
-  <div class="btns"><a class="btn p" href="#contact">Contact me</a><a class="btn" href="/Pranav_Jha_CV.pdf" download="Pranav_Jha_Software_Engineer_CV.pdf">Download CV ↓</a></div>
+  <div class="btns"><a class="btn p" href="#contact">Contact me</a><a class="btn" href="/Pranav_Jha_Software_Engineer_CV.pdf" download>Download CV ↓</a></div>
   <div class="notes">{notes.map(([t, d]) => <div class="fix"><h3>{t}</h3><p>{d}</p></div>)}</div>
   <h2>Problems <b>solved</b></h2>
   <div class="fixes">{fixes.map(f => <div class="fix"><h3>{f.problem}</h3><dl class="case"><dt>Challenge</dt><dd>{f.note}</dd><dt>Approach</dt><dd>{f.fix}</dd><dt>Outcome</dt><dd>{f.href ? <a href={f.href} target="_blank" rel="noopener">{f.result} ↗</a> : f.result}</dd></dl></div>)}</div>

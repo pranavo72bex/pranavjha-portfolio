@@ -8,7 +8,7 @@ const brand = { GitHub: '#000', LinkedIn: '#000', Medium: '#000' };
   <p class="email">{me.email}</p>
   <div class="btns">
     <a class="btn p" href={gmail} target="_blank" rel="noopener">Write in Gmail</a>
-    <a class="btn" href="/Pranav_Jha_CV.pdf" download="Pranav_Jha_Software_Engineer_CV.pdf">Download CV</a>
+    <a class="btn" href="/Pranav_Jha_Software_Engineer_CV.pdf" download>Download CV</a>
   </div>
   <div class="btns">{me.links.map(l => <a class="btn brand" style={`--brand:${brand[l.label]}`} href={l.href} target="_blank" rel="noopener">{l.label} ↗</a>)}</div>
   <p>© {new Date().getFullYear()} {me.name} · {me.location}</p>

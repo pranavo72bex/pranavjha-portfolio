@@ -62,7 +62,7 @@ Every picture is the real site, built locally with analytics switched off.
 
 | Page | What it shows |
 | --- | --- |
-| **Home** | Headline and summary, notes on current role, recognition and education, four problems solved (challenge, approach, outcome), areas of expertise with line icons, experience, and three pinned Medium articles. |
+| **Home** | Headline and summary, notes on most recent role, recognition and education, four problems solved (challenge, approach, outcome), areas of expertise with line icons, experience, and three pinned Medium articles. |
 | **About** | Summary notes, experience, areas of expertise and community contributions. |
 | **Projects** | Six case studies with context, approach, challenge and outcome, plus open-source repos from GitHub. |
 | **Writing** | Article thumbnails, titles, dates and topics from Medium. Each one links to the original. |

@@ -13,7 +13,7 @@ const ga = import.meta.env.PUBLIC_GA_ID;
 const ld = [
   { '@context': 'https://schema.org', '@type': 'Person', '@id': new URL('/#person', Astro.site).href, name: me.name, alternateName: ['pranavjha', 'Pranav Jha Nepal'],
     url: Astro.site.href, image: new URL('/social-preview.jpg', Astro.site).href, jobTitle: 'Software Engineer',
-    worksFor: { '@type': 'Organization', name: 'wesionaryTEAM' }, address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
+    address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
     knowsAbout: ['Software engineering', 'LLM engineering', 'AI agents', 'TypeScript', 'Python', 'Flutter'], sameAs: me.links.map(l => l.href.startsWith('http') ? l.href : `https://${l.href}`) },
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Pranav Jha', alternateName: 'pranavjha', url: Astro.site.href, inLanguage: 'en', author: { '@id': new URL('/#person', Astro.site).href } },
 ];

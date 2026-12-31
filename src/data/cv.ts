@@ -12,11 +12,11 @@ export const me = {
   bio: 'Software engineer with 7+ years of experience delivering production software and AI systems. I specialise in diagnosing difficult problems at their root and building solutions that hold up in production.',
 };
 export const jobs = [
-  { title: 'Software Engineer', org: 'wesionaryTEAM', when: 'Jan 2022 – present',
+  { title: 'Software Engineer', org: 'wesionaryTEAM', when: 'Jan 2022 – Dec 2026',
     points: ['Progressed from product feature work to owning core AI systems on the company\'s flagship data-analysis product.',
       'Led the LLM integration layer across multiple OpenAI GPT generations with zero regressions.',
       'Built an automated evaluation framework combining LLM-based semantic scoring with DA-Code benchmark tasks.',
-      'Review teammates\' pull requests. Won 1st place in the company-wide hackathon.'] },
+      'Reviewed teammates\' pull requests. Won 1st place in the company-wide hackathon.'] },
   { title: 'Flutter Developer', org: 'Manuels AV & Broadcast, Australia', when: 'Jan – Jul 2021',
     points: ['Shipped 3 Android apps (radio streaming, barcode scanning, productivity) from design to Google Play.',
       'Built responsive UIs with camera barcode scanning and background audio streaming.'] },
@@ -44,7 +44,7 @@ export const services = [
   ['Technical problem solving', 'Diagnosis of real-time, native and integration defects, down to third-party source code where required.'],
 ];
 export const notes = [
-  ['Current role', 'Software Engineer at wesionaryTEAM (2022 – present), responsible for the LLM integration and evaluation layer of an enterprise data-analysis product.'],
+  ['Most recent role', 'Software Engineer at wesionaryTEAM (2022 – 2026), responsible for the LLM integration and evaluation layer of an enterprise data-analysis product.'],
   ['Recognition', 'First place, company-wide hackathon. Author of 10+ technical articles on software engineering and AI.'],
   ['Education', 'BE in Electronics and Communication Engineering, Institute of Engineering, Dharan (2015 – 2019).'],
 ];

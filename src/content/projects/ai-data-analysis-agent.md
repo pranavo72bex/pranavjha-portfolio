@@ -1,6 +1,6 @@
 ---
 title: AI agent that analyzes spreadsheet data for enterprises
-period: 2025 – present
+period: 2025 – 2026
 summary: LLM agent that turns raw CSV data into statistics and interactive charts for Japanese enterprise customers.
 stack: [OpenAI API, Python, Chart.js, pandas, DA-Code]
 order: 1

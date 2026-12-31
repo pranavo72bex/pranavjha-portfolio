@@ -26,7 +26,7 @@ export const jobs = [
   { title: 'Flutter Developer', org: 'Manuels AV & Broadcast, Australia', when: 'Jan – Jul 2021',
     points: ['Shipped 3 Android apps (radio streaming, barcode scanning, productivity) from design to Google Play.',
       'Built responsive UIs with camera barcode scanning and background audio streaming.'] },
-  { title: 'Flutter Developer', org: 'Freelance', when: '2020 – 2022',
+  { title: 'Flutter Developer', org: 'Freelance', when: 'Late 2019 – 2022',
     points: ['Solo developer for government, agriculture, e-commerce and social-commerce clients, owning requirements through release.',
       'Launched a shopping and short-video social-commerce platform.'] },
 ];
@@ -41,7 +41,7 @@ export const skills: Record<string, string> = {
 export const oss = [
   'Two merged fixes to the Flutter framework (Material TimePicker).',
   'Nine pull requests to Canonical\'s Ubuntu Desktop Installer, including its flutter_lints 2.0 migration.',
-  'Accepted fixes to flutter_dotenv, readmore and VideoCompress; maintainer of 43 public repositories.',
+  'Accepted fixes to flutter_dotenv, readmore and VideoCompress; maintainer of 22 public repositories.',
   'Author of 10+ technical articles on software engineering, Linux and AI.',
 ];
 export const services = [
